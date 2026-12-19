@@ -1,0 +1,191 @@
+{
+ "notes": [],
+ "queries": {
+  "q01_geo": {
+   "rows": 8208,
+   "expected": 8208,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q01_nogeo": {
+   "rows": 8208,
+   "expected": 8208,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q02_geo": {
+   "rows": 10,
+   "expected": 10,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q02_nogeo": {
+   "rows": 10,
+   "expected": 10,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q03_geo": {
+   "rows": 14533,
+   "expected": 14533,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q03_nogeo": {
+   "rows": 14533,
+   "expected": 14533,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q04_geo": {
+   "rows": 20,
+   "expected": 20,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q04_nogeo": {
+   "rows": 20,
+   "expected": 20,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q05_geo": {
+   "rows": 162,
+   "expected": 162,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q05_nogeo": {
+   "rows": 162,
+   "expected": 162,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q06_geo": {
+   "rows": 50000,
+   "expected": 50000,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q06_nogeo": {
+   "rows": 50000,
+   "expected": 50000,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q07_geo": {
+   "rows": 120,
+   "expected": 120,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q07_nogeo": {
+   "rows": 120,
+   "expected": 120,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q08_geo": {
+   "rows": 10,
+   "expected": 10,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q08_nogeo": {
+   "rows": 10,
+   "expected": 10,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q09_geo": {
+   "rows": 26,
+   "expected": 26,
+   "rows_ok": true,
+   "counts_max_abs_diff": 0,
+   "counts_total": 50000,
+   "counts_ok": true,
+   "mode": "prepared"
+  },
+  "q09_nogeo": {
+   "rows": 26,
+   "expected": 26,
+   "rows_ok": true,
+   "counts_max_abs_diff": 0,
+   "counts_total": 82528,
+   "counts_ok": true,
+   "mode": "prepared"
+  },
+  "q10_geo": {
+   "rows": 50,
+   "expected": 50,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q10_nogeo": {
+   "rows": 50,
+   "expected": 50,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q11_geo": {
+   "rows": 5026,
+   "expected": 5026,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q11_nogeo": {
+   "rows": 5026,
+   "expected": 5026,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q12_geo": {
+   "rows": 14227,
+   "expected": 14227,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q12_nogeo": {
+   "rows": 14227,
+   "expected": 14227,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q13_geo": {
+   "rows": 100,
+   "expected": 100,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q13_nogeo": {
+   "rows": 100,
+   "expected": 100,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q14_geo": {
+   "rows": 91,
+   "expected": 91,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q14_nogeo": {
+   "rows": 91,
+   "expected": 91,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q15_geo": {
+   "rows": 115,
+   "expected": 115,
+   "rows_ok": true,
+   "mode": "prepared"
+  },
+  "q15_nogeo": {
+   "rows": 115,
+   "expected": 115,
+   "rows_ok": true,
+   "mode": "prepared"
+  }
+ }
+}

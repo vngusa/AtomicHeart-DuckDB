@@ -1,0 +1,75 @@
+Запрос q03 (nogeo): Выборка по прямоугольнику карты
+Параметры: {"lat0": 61.67, "lon0": 50.83, "min_lat": 61.2, "max_lat": 63.3, "min_lon": 49.3, "max_lon": 52.7}
+
+----- SQL -----
+SELECT r.id, r.name, r.lat, r.lon
+FROM record AS r
+WHERE r.lat BETWEEN 61.2 AND 63.3
+  AND r.lon BETWEEN 49.3 AND 52.7
+ORDER BY r.id
+
+----- EXPLAIN -----
+╭─ Projection ──────────────────────────────╮
+│ Projections:                              │
+│ __internal_decompress_string(#0), #1, #2, │
+│ #3                                        │
+│ ~10,000 rows                              │
+╰─────────────────────┬─────────────────────╯
+╭─ Order By ──────────┴─────────────────────╮
+│ Order By: id ASC                          │
+│ ~10,000 rows                              │
+╰─────────────────────┬─────────────────────╯
+╭─ Projection ────────┴─────────────────────╮
+│ Projections:                              │
+│ __internal_compress_string_uhugeint(#0),  │
+│ #1, #2, #3                                │
+│ ~10,000 rows                              │
+╰─────────────────────┬─────────────────────╯
+╭─ Projection ────────┴─────────────────────╮
+│ Projections: id, name, lat, lon           │
+│ ~10,000 rows                              │
+╰─────────────────────┬─────────────────────╯
+╭─ Seq Scan ──────────┴─────────────────────╮
+│ Table: dataset_nogeo.main.record          │
+│ Type: Sequential Scan                     │
+│ Projections: lat, lon, id, name           │
+│ Filters: (lat >= 61.2) AND (lat <= 63.3), │
+│          (lon >= 49.3) AND (lon <= 52.7)  │
+│ ~10,000 rows                              │
+╰───────────────────────────────────────────╯
+
+
+----- EXPLAIN ANALYZE -----
+╭─ Summary ───────────╮
+│ Total Time: 0.0042s │
+╰─────────────────────╯
+╭─ Projection ──────────────────────────────╮
+│ Projections:                              │
+│ __internal_decompress_string(#0), #1, #2, │
+│ #3                                        │
+│ 14,533 rows                           0µs │
+╰─────────────────────┒┎────────────────────╯
+╭─ Order By ──────────┚┖────────────────────╮
+│ Order By: id ASC                          │
+│ 14,533 rows                           0µs │
+╰─────────────────────┒┎────────────────────╯
+╭─ Projection ────────┚┖────────────────────╮
+│ Projections:                              │
+│ __internal_compress_string_uhugeint(#0),  │
+│ #1, #2, #3                                │
+│ 14,533 rows                           0µs │
+╰─────────────────────┒┎────────────────────╯
+╭─ Projection ────────┚┖────────────────────╮
+│ Projections: id, name, lat, lon           │
+│ 14,533 rows                           0µs │
+╰─────────────────────┒┎────────────────────╯
+╭─ Table Scan ────────┚┖────────────────────╮
+│ Table: dataset_nogeo.main.record          │
+│ Type: Sequential Scan                     │
+│ Projections: lat, lon, id, name           │
+│ Filters: (lat >= 61.2) AND (lat <= 63.3), │
+│          (lon >= 49.3) AND (lon <= 52.7)  │
+│ Row Groups Scanned: 1 / 1                 │
+│ 14,533 rows                           0µs │
+╰───────────────────────────────────────────╯
+

@@ -1,0 +1,31 @@
+query_id,variant,index_used,index_names,operators
+q01,geo,R-tree (Rtree Index Scan),idx_record_geom,Projection; Order By; Filter; Rtree Index Scan
+q01,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Filter; Seq Scan
+q02,geo,индекс не использован (Seq Scan),,Projection; Order By; Hash Join; Seq Scan; Top N
+q02,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Hash Join; Seq Scan; Top N
+q03,geo,индекс не использован (Seq Scan),,Projection; Order By; Seq Scan
+q03,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Seq Scan
+q04,geo,индекс не использован (Seq Scan),,Top N; Projection; Hash Join; Seq Scan
+q04,nogeo,индекс не использован (Seq Scan),,Top N; Projection; Hash Join; Seq Scan
+q05,geo,R-tree (Rtree Index Scan),idx_record_geom,Order By; Hash Group By; Projection; Hash Join; Seq Scan; Filter; Rtree Index Scan
+q05,nogeo,индекс не использован (Seq Scan),,Order By; Hash Group By; Projection; Hash Join; Seq Scan; Filter
+q06,geo,индекс не использован (Seq Scan),18,Projection; Order By; CTE; Seq Scan; Hash Join; CTE Scan; Hash Group By; Cross Product
+q06,nogeo,индекс не использован (Seq Scan),18,Projection; Order By; CTE; Seq Scan; Hash Join; CTE Scan; Hash Group By; Cross Product
+q07,geo,индекс не использован (Seq Scan),,Order By; Projection; Seq Scan
+q07,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Hash Group By; Seq Scan
+q08,geo,индекс не использован (Seq Scan),,Top N; Projection; Window; Hash Group By; Hash Join; Seq Scan
+q08,nogeo,индекс не использован (Seq Scan),,Top N; Projection; Window; Hash Group By; Hash Join; Seq Scan
+q09,geo,R-tree (Rtree Index Scan),idx_record_geom,Order By; Projection; Hash Group By; Spatial Join; Rtree Index Scan; Seq Scan
+q09,nogeo,индекс не использован (Seq Scan),,Order By; Projection; Hash Group By; Piecewise Merge Join; Seq Scan
+q10,geo,индекс не использован (Seq Scan),,Top N; Projection; Hash Join; Seq Scan; Filter
+q10,nogeo,индекс не использован (Seq Scan),,Top N; Projection; Hash Join; Filter; Seq Scan
+q11,geo,R-tree (Rtree Index Scan),idx_record_geom,Projection; Order By; Filter; Rtree Index Scan
+q11,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Filter; Seq Scan
+q12,geo,индекс не использован (Seq Scan),,Projection; Order By; Filter; Seq Scan
+q12,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Filter; Seq Scan
+q13,geo,индекс не использован (Seq Scan),,Top N; Projection; Seq Scan
+q13,nogeo,индекс не использован (Seq Scan),,Top N; Projection; Seq Scan
+q14,geo,R-tree (Rtree Index Scan),idx_record_geom,Projection; Order By; Filter; Rtree Index Scan
+q14,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Seq Scan
+q15,geo,R-tree (Rtree Index Scan),idx_record_geom,Projection; Order By; Filter; Rtree Index Scan
+q15,nogeo,индекс не использован (Seq Scan),,Projection; Order By; Filter; Seq Scan

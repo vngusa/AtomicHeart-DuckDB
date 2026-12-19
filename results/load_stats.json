@@ -1,0 +1,125 @@
+{
+ "geo": {
+  "variant": "geo",
+  "duckdb_version": "2.0.1",
+  "settings": {
+   "threads": 4,
+   "memory_limit": "2GB"
+  },
+  "ddl_s": 0.012,
+  "load_s": 0.639,
+  "index_times_s": {
+   "idx_record_geom": 0.014,
+   "idx_place_geom": 0.001,
+   "idx_municipality_geom": 0.001,
+   "idx_record_type": 0.009,
+   "idx_record_faction": 0.009,
+   "idx_record_place": 0.01,
+   "idx_record_category": 0.011,
+   "idx_record_ability_ability": 0.022
+  },
+  "index_s": 0.078,
+  "index_errors": [],
+  "analyze_s": 0.0,
+  "total_s": 0.729,
+  "rows": {
+   "record_type": 7,
+   "category": 223,
+   "faction": 27,
+   "appearance": 4,
+   "ability": 240,
+   "image": 260,
+   "place": 26,
+   "municipality": 26,
+   "record": 50000,
+   "record_ability": 95998
+  },
+  "pragma_database_size": {
+   "database_name": "dataset_geo",
+   "database_size": "29.7 MiB",
+   "block_size": "262144",
+   "total_blocks": "119",
+   "used_blocks": "119",
+   "free_blocks": "0",
+   "wal_size": "0 bytes",
+   "memory_usage": "21.0 MiB",
+   "memory_limit": "1.8 GiB"
+  },
+  "indexes": [
+   "idx_municipality_geom",
+   "idx_place_geom",
+   "idx_record_ability_ability",
+   "idx_record_category",
+   "idx_record_faction",
+   "idx_record_geom",
+   "idx_record_place",
+   "idx_record_type"
+  ],
+  "spatial_extension_version": "37bff11aea",
+  "geom_mismatch_rows": 0,
+  "data_md5": "e56fe5f48208058e89181ce2f6cfd0c4",
+  "file_size_bytes": 31207424
+ },
+ "nogeo": {
+  "variant": "nogeo",
+  "duckdb_version": "2.0.1",
+  "settings": {
+   "threads": 4,
+   "memory_limit": "2GB"
+  },
+  "ddl_s": 0.012,
+  "load_s": 0.631,
+  "index_times_s": {
+   "idx_record_lat": 0.02,
+   "idx_record_lon": 0.02,
+   "idx_record_lat_lon": 0.022,
+   "idx_place_lat_lon": 0.001,
+   "idx_record_type": 0.009,
+   "idx_record_faction": 0.009,
+   "idx_record_place": 0.01,
+   "idx_record_category": 0.011,
+   "idx_record_ability_ability": 0.022
+  },
+  "index_s": 0.124,
+  "index_errors": [],
+  "analyze_s": 0.0,
+  "total_s": 0.767,
+  "rows": {
+   "record_type": 7,
+   "category": 223,
+   "faction": 27,
+   "appearance": 4,
+   "ability": 240,
+   "image": 260,
+   "place": 26,
+   "municipality": 26,
+   "record": 50000,
+   "record_ability": 95998
+  },
+  "pragma_database_size": {
+   "database_name": "dataset_nogeo",
+   "database_size": "34.2 MiB",
+   "block_size": "262144",
+   "total_blocks": "137",
+   "used_blocks": "137",
+   "free_blocks": "0",
+   "wal_size": "0 bytes",
+   "memory_usage": "21.7 MiB",
+   "memory_limit": "1.8 GiB"
+  },
+  "indexes": [
+   "idx_place_lat_lon",
+   "idx_record_ability_ability",
+   "idx_record_category",
+   "idx_record_faction",
+   "idx_record_lat",
+   "idx_record_lat_lon",
+   "idx_record_lon",
+   "idx_record_place",
+   "idx_record_type"
+  ],
+  "data_md5": "e56fe5f48208058e89181ce2f6cfd0c4",
+  "file_size_bytes": 35926016
+ },
+ "same_logical_data": true
+}

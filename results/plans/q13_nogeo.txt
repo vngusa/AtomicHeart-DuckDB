@@ -1,0 +1,49 @@
+Запрос q13 (nogeo): 100 ближайших записей (KNN)
+Параметры: {"lat0": 61.67, "lon0": 50.83, "n": 100}
+
+----- SQL -----
+SELECT r.id, r.name,
+       haversine_m(61.67, 50.83, r.lat, r.lon) AS dist_m
+FROM record AS r
+ORDER BY dist_m, r.id
+LIMIT CAST(100 AS BIGINT)
+
+----- EXPLAIN -----
+╭─ Top N ──────────────────────────╮
+│ Top: 100                         │
+│ Order By: dist_m ASC, id ASC     │
+│ ~100 rows                        │
+╰─────────────────┬────────────────╯
+╭─ Projection ────┴────────────────╮
+│ Projections: id, name, dist_m    │
+│ ~50,000 rows                     │
+╰─────────────────┬────────────────╯
+╭─ Seq Scan ──────┴────────────────╮
+│ Table: dataset_nogeo.main.record │
+│ Type: Sequential Scan            │
+│ Projections: id, name, lat, lon  │
+│ ~50,000 rows                     │
+╰──────────────────────────────────╯
+
+
+----- EXPLAIN ANALYZE -----
+╭─ Summary ───────────╮
+│ Total Time: 0.0051s │
+╰─────────────────────╯
+╭─ Top N ──────────────────────────╮
+│ Top: 100                         │
+│ Order By: dist_m ASC, id ASC     │
+│ 100 rows                     0µs │
+╰─────────────────┒┎───────────────╯
+╭─ Projection ────┚┖───────────────╮
+│ Projections: id, name, dist_m    │
+│ 50,000 rows                  0µs │
+╰─────────────────┒┎───────────────╯
+╭─ Table Scan ────┚┖───────────────╮
+│ Table: dataset_nogeo.main.record │
+│ Type: Sequential Scan            │
+│ Projections: id, name, lat, lon  │
+│ Row Groups Scanned: 1 / 1        │
+│ 50,000 rows                  0µs │
+╰──────────────────────────────────╯
+

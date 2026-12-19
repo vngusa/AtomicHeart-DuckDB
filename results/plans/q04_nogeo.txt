@@ -1,0 +1,85 @@
+Запрос q04 (nogeo): 20 ближайших персонажей фракции
+Параметры: {"lat0": 61.67, "lon0": 50.83, "n": 20, "type_name": "персонаж", "faction_name": "Предприятие 3826"}
+
+----- SQL -----
+SELECT r.id, r.name, f.name AS faction,
+       haversine_m(61.67, 50.83, r.lat, r.lon) AS dist_m
+FROM record AS r
+JOIN record_type AS t ON t.id = r.type_id
+JOIN faction AS f ON f.id = r.faction_id
+WHERE t.name = 'персонаж'
+  AND f.name = 'Предприятие 3826'
+ORDER BY dist_m, r.id
+LIMIT CAST(20 AS BIGINT)
+
+----- EXPLAIN -----
+╭─ Top N ──────────────────────────╮
+│ Top: 20                          │
+│ Order By: dist_m ASC, id ASC     │
+│ ~20 rows                         │
+╰─────────────────┬────────────────╯
+╭─ Projection ────┴────────────────╮
+│ Projections: id, name, faction,  │
+│              dist_m              │
+│ ~264 rows                        │
+╰─────────────────┬────────────────╯
+╭─ Hash Join ─────┴────────────────╮
+│ Join Type: INNER                 │
+│ Conditions: type_id = id         │
+│ ~264 rows                        │
+╰─────────────────┬────────────────╯
+                  ├───────────────────────────────────────────────────────────────────────────────╮
+╭─ Hash Join ─────┴────────────────╮                                          ╭─ Seq Scan ────────┴───────────────────╮
+│ Join Type: INNER                 │                                          │ Table: dataset_nogeo.main.record_type │
+│ Conditions: faction_id = id      │                                          │ Type: Sequential Scan                 │
+│ ~1,851 rows                      │                                          │ Projections: id                       │
+╰─────────────────┬────────────────╯                                          │ Filters: name = 'персонаж'            │
+                  ├──────────────────────────────────────╮                    │ ~1 row                                │
+╭─ Seq Scan ──────┴────────────────╮  ╭─ Seq Scan ───────┴─────────────────╮  ╰───────────────────────────────────────╯
+│ Table: dataset_nogeo.main.record │  │ Table: dataset_nogeo.main.faction  │
+│ Type: Sequential Scan            │  │ Type: Sequential Scan              │
+│ Projections: type_id,            │  │ Projections: id, name              │
+│              faction_id, id,     │  │ Filters: name = 'Предприятие 3826' │
+│              name, lat, lon      │  │ ~1 row                             │
+│ ~50,000 rows                     │  ╰────────────────────────────────────╯
+╰──────────────────────────────────╯
+
+
+----- EXPLAIN ANALYZE -----
+╭─ Summary ───────────╮
+│ Total Time: 0.0035s │
+╰─────────────────────╯
+╭─ Top N ──────────────────────────╮
+│ Top: 20                          │
+│ Order By: dist_m ASC, id ASC     │
+│ 20 rows                      0µs │
+╰─────────────────┒┎───────────────╯
+╭─ Projection ────┚┖───────────────╮
+│ Projections: id, name, faction,  │
+│              dist_m              │
+│ 3,534 rows                   0µs │
+╰─────────────────┒┎───────────────╯
+╭─ Hash Join ─────┚┖───────────────╮
+│ Join Type: INNER                 │
+│ Conditions: type_id = id         │
+│ 3,534 rows                   0µs │
+╰─────────────────┰┰───────────────╯
+                  ┃┠──────────────────────────────────────────────────────────────────────────────╮
+╭─ Hash Join ─────┚┖───────────────╮                                          ╭─ Table Scan ──────┴───────────────────╮
+│ Join Type: INNER                 │                                          │ Table: dataset_nogeo.main.record_type │
+│ Conditions: faction_id = id      │                                          │ Type: Index Scan                      │
+│ 3,534 rows                   0µs │                                          │ Projections: id                       │
+╰─────────────────┰┰───────────────╯                                          │ Filters: name = 'персонаж'            │
+                  ┃┠─────────────────────────────────────╮                    │ Row Groups Scanned: 0 / 1             │
+╭─ Table Scan ────┚┖───────────────╮  ╭─ Table Scan ─────┴─────────────────╮  │ 1 row                             0µs │
+│ Table: dataset_nogeo.main.record │  │ Table: dataset_nogeo.main.faction  │  ╰───────────────────────────────────────╯
+│ Type: Sequential Scan            │  │ Type: Index Scan                   │
+│ Projections: type_id,            │  │ Projections: id, name              │
+│              faction_id, id,     │  │ Filters: name = 'Предприятие 3826' │
+│              name, lat, lon      │  │ Row Groups Scanned: 0 / 1          │
+│ Dynamic Filters: type_id = 1,    │  │ 1 row                          0µs │
+│                  faction_id = 1  │  ╰────────────────────────────────────╯
+│ Row Groups Scanned: 1 / 1        │
+│ 3,534 rows                   0µs │
+╰──────────────────────────────────╯
+

@@ -1,0 +1,98 @@
+Запрос q07 (nogeo): Плотность записей по сетке 0.25 градуса
+Параметры: {"lat0": 61.67, "lon0": 50.83, "grid_step": 0.25}
+
+----- SQL -----
+SELECT CAST(FLOOR(r.lat / 0.25) AS INTEGER) AS cell_lat,
+       CAST(FLOOR(r.lon / 0.25) AS INTEGER) AS cell_lon,
+       count(*) AS n
+FROM record AS r
+GROUP BY cell_lat, cell_lon
+ORDER BY n DESC, cell_lat, cell_lon
+
+----- EXPLAIN -----
+╭─ Projection ──────────────────────────────────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_decompress_integral_integer(#0, 237),                                  │
+│ __internal_decompress_integral_integer(#1, 191), #2                               │
+│ ~25,000 rows                                                                      │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Order By ──────────────────────────────┴─────────────────────────────────────────╮
+│ Order By: n DESC, cell_lat ASC, cell_lon ASC                                      │
+│ ~25,000 rows                                                                      │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Projection ────────────────────────────┴─────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_compress_integral_utinyint(#0, 237),                                   │
+│ __internal_compress_integral_utinyint(#1, 191), #2                                │
+│ ~25,000 rows                                                                      │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Projection ────────────────────────────┴─────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_decompress_integral_integer(#0, 237),                                  │
+│ __internal_decompress_integral_integer(#1, 191), #2                               │
+│ ~25,000 rows                                                                      │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Hash Group By ─────────────────────────┴─────────────────────────────────────────╮
+│ Groups: #0, #1                                                                    │
+│ Aggregates: count_star()                                                          │
+│ ~25,000 rows                                                                      │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Projection ────────────────────────────┴─────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_compress_integral_utinyint(CAST(floor((lat / 0.25)) AS INTEGER), 237), │
+│ __internal_compress_integral_utinyint(CAST(floor((lon / 0.25)) AS INTEGER), 191)  │
+│ ~50,000 rows                                                                      │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Seq Scan ──────────────────────────────┴─────────────────────────────────────────╮
+│ Table: dataset_nogeo.main.record                                                  │
+│ Type: Sequential Scan                                                             │
+│ Projections: lat, lon                                                             │
+│ ~50,000 rows                                                                      │
+╰───────────────────────────────────────────────────────────────────────────────────╯
+
+
+----- EXPLAIN ANALYZE -----
+╭─ Summary ───────────╮
+│ Total Time: 0.0018s │
+╰─────────────────────╯
+╭─ Projection ──────────────────────────────────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_decompress_integral_integer(#0, 237),                                  │
+│ __internal_decompress_integral_integer(#1, 191), #2                               │
+│ 120 rows                                                                      0µs │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Order By ──────────────────────────────┴─────────────────────────────────────────╮
+│ Order By: n DESC, cell_lat ASC, cell_lon ASC                                      │
+│ 120 rows                                                                      0µs │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Projection ────────────────────────────┴─────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_compress_integral_utinyint(#0, 237),                                   │
+│ __internal_compress_integral_utinyint(#1, 191), #2                                │
+│ 120 rows                                                                      0µs │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Projection ────────────────────────────┴─────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_decompress_integral_integer(#0, 237),                                  │
+│ __internal_decompress_integral_integer(#1, 191), #2                               │
+│ 120 rows                                                                      0µs │
+╰─────────────────────────────────────────┬─────────────────────────────────────────╯
+╭─ Hash Group By ─────────────────────────┴─────────────────────────────────────────╮
+│ Groups: #0, #1                                                                    │
+│ Aggregates: count_star()                                                          │
+│ 120 rows                                                                      0µs │
+╰─────────────────────────────────────────┒┎────────────────────────────────────────╯
+╭─ Projection ────────────────────────────┚┖────────────────────────────────────────╮
+│ Projections:                                                                      │
+│ __internal_compress_integral_utinyint(CAST(floor((lat / 0.25)) AS INTEGER), 237), │
+│ __internal_compress_integral_utinyint(CAST(floor((lon / 0.25)) AS INTEGER), 191)  │
+│ 50,000 rows                                                                   0µs │
+╰─────────────────────────────────────────┒┎────────────────────────────────────────╯
+╭─ Table Scan ────────────────────────────┚┖────────────────────────────────────────╮
+│ Table: dataset_nogeo.main.record                                                  │
+│ Type: Sequential Scan                                                             │
+│ Projections: lat, lon                                                             │
+│ Row Groups Scanned: 1 / 1                                                         │
+│ 50,000 rows                                                                   0µs │
+╰───────────────────────────────────────────────────────────────────────────────────╯
+

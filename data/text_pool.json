@@ -1,0 +1,3657 @@
+{
+ "names": {
+  "персонаж": [
+   {
+    "ru": "Алексей Фёдорович Соколов",
+    "orig": "Aleksey Fedorovich Sokolov"
+   },
+   {
+    "ru": "Екатерина Васильевна Лебедева",
+    "orig": "Ekaterina Vasilyevna Lebedeva"
+   },
+   {
+    "ru": "Владимир Иванович Новиков",
+    "orig": "Vladimir Ivanovich Novikov"
+   },
+   {
+    "ru": "Марина Сергеевна Морозова",
+    "orig": "Marina Sergeevna Morozova"
+   },
+   {
+    "ru": "Николай Павлович Петров",
+    "orig": "Nikolay Pavlovich Pyotrov"
+   },
+   {
+    "ru": "Анна Дмитриевна Иванова",
+    "orig": "Anna Dmitrievna Ivanova"
+   },
+   {
+    "ru": "Сергей Викторович Смирнов",
+    "orig": "Sergey Viktorovich Smirnov"
+   },
+   {
+    "ru": "Татьяна Александровна Кузнецова",
+    "orig": "Tatyana Alexandrovna Kuznetsova"
+   },
+   {
+    "ru": "Борис Алексеевич Зайцев",
+    "orig": "Boris Alekseevich Zaytsev"
+   },
+   {
+    "ru": "Ольга Николаевна Козлова",
+    "orig": "Olga Nikolaevna Kozlova"
+   },
+   {
+    "ru": "Алексей Николаевич Колобков",
+    "orig": "Aleksey Nikolaevich Kolobkov"
+   },
+   {
+    "ru": "Екатерина Сергеевна Синицына",
+    "orig": "Ekaterina Sergeevna Sinitsyna"
+   },
+   {
+    "ru": "Иван Иванович Молотков",
+    "orig": "Ivan Ivanovich Molotkov"
+   },
+   {
+    "ru": "Анастасия Васильевна Трофимова",
+    "orig": "Anastasiya Vasilyevna Trofimova"
+   },
+   {
+    "ru": "Михаил Петрович Ершов",
+    "orig": "Mikhail Pyotrovich Yershov"
+   },
+   {
+    "ru": "Нина Дмитриевна Громова",
+    "orig": "Nina Dmitrievna Gromova"
+   },
+   {
+    "ru": "Юрий Алексеевич Коновалов",
+    "orig": "Yuriy Alekseevich Konovalov"
+   },
+   {
+    "ru": "Татьяна Ивановна Белова",
+    "orig": "Tatyana Ivanovna Belova"
+   },
+   {
+    "ru": "Василий Сергеевич Родионов",
+    "orig": "Vasiliy Sergeyevich Rodionov"
+   },
+   {
+    "ru": "Ольга Викторовна Воробьева",
+    "orig": "Olga Viktorovna Vorobyeva"
+   },
+   {
+    "ru": "Светлана Николаевна Пономарева",
+    "orig": "Svetlana Nikolayevna Ponomareva"
+   },
+   {
+    "ru": "Григорий Васильевич Шубин",
+    "orig": "Grigory Vasilyevich Shubin"
+   },
+   {
+    "ru": "Анна Петровна Иванова",
+    "orig": "Anna Pyotrovna Ivanova"
+   },
+   {
+    "ru": "Дмитрий Александрович Смирнов",
+    "orig": "Dmitry Alexandrovich Smirnov"
+   },
+   {
+    "ru": "Елизавета Михайловна Кузнецова",
+    "orig": "Elizaveta Mikhайловna Kuznetsova"
+   },
+   {
+    "ru": "Клавдия Степановна Дмитриева",
+    "orig": "Klavdia Stepanovna Dmitrieva"
+   },
+   {
+    "ru": "Владимир Ильич Ларионов",
+    "orig": "Vladimir Ilyich Larionov"
+   },
+   {
+    "ru": "Зоя Павловна Козлова",
+    "orig": "Zoya Pavlovna Kozlova"
+   },
+   {
+    "ru": "Александр Михайлович Лаптев",
+    "orig": "Alexander Mikhaylovich Laptev"
+   },
+   {
+    "ru": "Надежда Семеновна Лебедева",
+    "orig": "Nadezhda Semenovna Lebedeva"
+   },
+   {
+    "ru": "Ирина Валерьевна Сидорова",
+    "orig": "Irina Valeryevna Sidorova"
+   },
+   {
+    "ru": "Борис Николаевич Лобов",
+    "orig": "Boris Nikolaevich Lobov"
+   },
+   {
+    "ru": "Марина Николаевна Морозова",
+    "orig": "Marina Nikolaevna Morozova"
+   },
+   {
+    "ru": "Сергей Егорович Прокофьев",
+    "orig": "Sergey Egorovich Prokofyev"
+   },
+   {
+    "ru": "Любовь Федоровна Рыбакова",
+    "orig": "Lyubov Fedorovna Rybakova"
+   },
+   {
+    "ru": "Николай Григорьевич Быков",
+    "orig": "Nikolay Grigorevich Bykov"
+   },
+   {
+    "ru": "Людмила Александровна Потапова",
+    "orig": "Lyudmila Aleksandrovna Potapova"
+   },
+   {
+    "ru": "Антон Евгеньевич Морозов",
+    "orig": "Anton Yevgenievich Morozov"
+   },
+   {
+    "ru": "Тамара Викторовна Яковлева",
+    "orig": "Tamara Victorovna Yakovenko"
+   },
+   {
+    "ru": "Вера Игоревна Петрова",
+    "orig": "Vera Igorevna Pyotrova"
+   },
+   {
+    "ru": "Игорь Лазарев",
+    "orig": "Igor Lazarev"
+   },
+   {
+    "ru": "Сергей Власов",
+    "orig": "Sergey Vlasov"
+   },
+   {
+    "ru": "Андрей Комаров",
+    "orig": "Andrey Komarov"
+   },
+   {
+    "ru": "Георгий Орлов",
+    "orig": "Georgy Orlov"
+   },
+   {
+    "ru": "Игорь Громов",
+    "orig": "Igor Gromov"
+   },
+   {
+    "ru": "Михаил Фролов",
+    "orig": "Mikhail Frolov"
+   },
+   {
+    "ru": "Борис Титов",
+    "orig": "Boris Titov"
+   },
+   {
+    "ru": "Дмитрий Белов",
+    "orig": "Dmitry Belov"
+   },
+   {
+    "ru": "Игорь Зайцев",
+    "orig": "Igor Zaytsev"
+   },
+   {
+    "ru": "Мария Назарова",
+    "orig": "Maria Nazarova"
+   },
+   {
+    "ru": "Борис Назаров",
+    "orig": "Boris Nazarov"
+   },
+   {
+    "ru": "Елена Захарова",
+    "orig": "Elena Zakharova"
+   },
+   {
+    "ru": "Пётр Комаров",
+    "orig": "Pyotr Komarov"
+   },
+   {
+    "ru": "Ольга Комарова",
+    "orig": "Olga Komarova"
+   },
+   {
+    "ru": "Тамара Крылова",
+    "orig": "Tamara Krylova"
+   },
+   {
+    "ru": "Валентина Орлова",
+    "orig": "Valentina Orlova"
+   },
+   {
+    "ru": "Алексей Мельников",
+    "orig": "Alexey Melnikov"
+   },
+   {
+    "ru": "Лев Зайцев",
+    "orig": "Lev Zaytsev"
+   },
+   {
+    "ru": "Сергей Дроздов",
+    "orig": "Sergey Drozdov"
+   },
+   {
+    "ru": "Алексей Широков",
+    "orig": "Alexey Shirokov"
+   },
+   {
+    "ru": "Анна Данилова",
+    "orig": "Anna Danilova"
+   },
+   {
+    "ru": "Георгий Лазарев",
+    "orig": "Georgy Lazarev"
+   },
+   {
+    "ru": "Игорь Данилов",
+    "orig": "Igor Danilov"
+   },
+   {
+    "ru": "Николай Зайцев",
+    "orig": "Nikolay Zaytsev"
+   },
+   {
+    "ru": "Иван Лазарев",
+    "orig": "Ivan Lazarev"
+   },
+   {
+    "ru": "Николай Фролов",
+    "orig": "Nikolay Frolov"
+   },
+   {
+    "ru": "Борис Комаров",
+    "orig": "Boris Komarov"
+   },
+   {
+    "ru": "Иван Белов",
+    "orig": "Ivan Belov"
+   },
+   {
+    "ru": "Валентина Крылова",
+    "orig": "Valentina Krylova"
+   },
+   {
+    "ru": "Валентина Назарова",
+    "orig": "Valentina Nazarova"
+   },
+   {
+    "ru": "Игорь Дроздов",
+    "orig": "Igor Drozdov"
+   },
+   {
+    "ru": "Игорь Широков",
+    "orig": "Igor Shirokov"
+   },
+   {
+    "ru": "Игорь Орлов",
+    "orig": "Igor Orlov"
+   },
+   {
+    "ru": "Лев Лазарев",
+    "orig": "Lev Lazarev"
+   },
+   {
+    "ru": "Алексей Куликов",
+    "orig": "Alexey Kulikov"
+   },
+   {
+    "ru": "Пётр Власов",
+    "orig": "Pyotr Vlasov"
+   },
+   {
+    "ru": "Тамара Власова",
+    "orig": "Tamara Vlasova"
+   },
+   {
+    "ru": "Мария Соколова",
+    "orig": "Maria Sokolova"
+   },
+   {
+    "ru": "Алексей Дроздов",
+    "orig": "Alexey Drozdov"
+   },
+   {
+    "ru": "Игорь Мельников",
+    "orig": "Igor Melnikov"
+   },
+   {
+    "ru": "Галина Громова",
+    "orig": "Galina Gromova"
+   },
+   {
+    "ru": "Мария Лазарева",
+    "orig": "Maria Lazareva"
+   },
+   {
+    "ru": "Михаил Титов",
+    "orig": "Mikhail Titov"
+   },
+   {
+    "ru": "Галина Соколова",
+    "orig": "Galina Sokolova"
+   },
+   {
+    "ru": "Пётр Лазарев",
+    "orig": "Pyotr Lazarev"
+   },
+   {
+    "ru": "Ольга Данилова",
+    "orig": "Olga Danilova"
+   },
+   {
+    "ru": "Игорь Соколов",
+    "orig": "Igor Sokolov"
+   },
+   {
+    "ru": "Сергей Зайцев",
+    "orig": "Sergey Zaytsev"
+   },
+   {
+    "ru": "Ольга Белова",
+    "orig": "Olga Belova"
+   },
+   {
+    "ru": "Андрей Мельников",
+    "orig": "Andrey Melnikov"
+   },
+   {
+    "ru": "Георгий Куликов",
+    "orig": "Georgy Kulikov"
+   },
+   {
+    "ru": "Николай Громов",
+    "orig": "Nikolay Gromov"
+   },
+   {
+    "ru": "Тамара Данилова",
+    "orig": "Tamara Danilova"
+   },
+   {
+    "ru": "Алексей Захаров",
+    "orig": "Alexey Zakharov"
+   },
+   {
+    "ru": "Михаил Крылов",
+    "orig": "Mikhail Krylov"
+   },
+   {
+    "ru": "Андрей Орлов",
+    "orig": "Andrey Orlov"
+   },
+   {
+    "ru": "Лев Широков",
+    "orig": "Lev Shirokov"
+   },
+   {
+    "ru": "Николай Куликов",
+    "orig": "Nikolay Kulikov"
+   },
+   {
+    "ru": "Валентина Власова",
+    "orig": "Valentina Vlasova"
+   },
+   {
+    "ru": "Ольга Куликова",
+    "orig": "Olga Kulikova"
+   },
+   {
+    "ru": "Сергей Фролов",
+    "orig": "Sergey Frolov"
+   },
+   {
+    "ru": "Галина Захарова",
+    "orig": "Galina Zakharova"
+   },
+   {
+    "ru": "Пётр Громов",
+    "orig": "Pyotr Gromov"
+   },
+   {
+    "ru": "Николай Назаров",
+    "orig": "Nikolay Nazarov"
+   },
+   {
+    "ru": "Борис Соколов",
+    "orig": "Boris Sokolov"
+   },
+   {
+    "ru": "Пётр Данилов",
+    "orig": "Pyotr Danilov"
+   },
+   {
+    "ru": "Ольга Громова",
+    "orig": "Olga Gromova"
+   },
+   {
+    "ru": "Дмитрий Титов",
+    "orig": "Dmitry Titov"
+   },
+   {
+    "ru": "Дмитрий Крылов",
+    "orig": "Dmitry Krylov"
+   },
+   {
+    "ru": "Дмитрий Мельников",
+    "orig": "Dmitry Melnikov"
+   },
+   {
+    "ru": "Игорь Фролов",
+    "orig": "Igor Frolov"
+   },
+   {
+    "ru": "Ольга Широкова",
+    "orig": "Olga Shirokova"
+   },
+   {
+    "ru": "Иван Титов",
+    "orig": "Ivan Titov"
+   },
+   {
+    "ru": "Николай Захаров",
+    "orig": "Nikolay Zakharov"
+   },
+   {
+    "ru": "Тамара Захарова",
+    "orig": "Tamara Zakharova"
+   },
+   {
+    "ru": "Тамара Лазарева",
+    "orig": "Tamara Lazareva"
+   },
+   {
+    "ru": "Мария Орлова",
+    "orig": "Maria Orlova"
+   },
+   {
+    "ru": "Николай Орлов",
+    "orig": "Nikolay Orlov"
+   },
+   {
+    "ru": "Георгий Белов",
+    "orig": "Georgy Belov"
+   },
+   {
+    "ru": "Сергей Захаров",
+    "orig": "Sergey Zakharov"
+   },
+   {
+    "ru": "Андрей Власов",
+    "orig": "Andrey Vlasov"
+   },
+   {
+    "ru": "Дмитрий Соколов",
+    "orig": "Dmitry Sokolov"
+   },
+   {
+    "ru": "Ольга Титова",
+    "orig": "Olga Titova"
+   },
+   {
+    "ru": "Михаил Захаров",
+    "orig": "Mikhail Zakharov"
+   },
+   {
+    "ru": "Михаил Соколов",
+    "orig": "Mikhail Sokolov"
+   },
+   {
+    "ru": "Николай Власов",
+    "orig": "Nikolay Vlasov"
+   },
+   {
+    "ru": "Виктор Громов",
+    "orig": "Viktor Gromov"
+   },
+   {
+    "ru": "Лев Мельников",
+    "orig": "Lev Melnikov"
+   },
+   {
+    "ru": "Пётр Зайцев",
+    "orig": "Pyotr Zaytsev"
+   },
+   {
+    "ru": "Лев Данилов",
+    "orig": "Lev Danilov"
+   },
+   {
+    "ru": "Анна Фролова",
+    "orig": "Anna Frolova"
+   },
+   {
+    "ru": "Михаил Данилов",
+    "orig": "Mikhail Danilov"
+   },
+   {
+    "ru": "Ольга Руднева",
+    "orig": "Olga Rudneva"
+   },
+   {
+    "ru": "Георгий Крылов",
+    "orig": "Georgy Krylov"
+   },
+   {
+    "ru": "Георгий Захаров",
+    "orig": "Georgy Zakharov"
+   },
+   {
+    "ru": "Сергей Широков",
+    "orig": "Sergey Shirokov"
+   },
+   {
+    "ru": "Сергей Лазарев",
+    "orig": "Sergey Lazarev"
+   },
+   {
+    "ru": "Тамара Руднева",
+    "orig": "Tamara Rudneva"
+   },
+   {
+    "ru": "Елена Комарова",
+    "orig": "Elena Komarova"
+   },
+   {
+    "ru": "Георгий Титов",
+    "orig": "Georgy Titov"
+   },
+   {
+    "ru": "Виктор Соколов",
+    "orig": "Viktor Sokolov"
+   },
+   {
+    "ru": "Андрей Дроздов",
+    "orig": "Andrey Drozdov"
+   },
+   {
+    "ru": "Валентина Широкова",
+    "orig": "Valentina Shirokova"
+   },
+   {
+    "ru": "Мария Широкова",
+    "orig": "Maria Shirokova"
+   },
+   {
+    "ru": "Михаил Громов",
+    "orig": "Mikhail Gromov"
+   },
+   {
+    "ru": "Борис Фролов",
+    "orig": "Boris Frolov"
+   },
+   {
+    "ru": "Иван Крылов",
+    "orig": "Ivan Krylov"
+   },
+   {
+    "ru": "Игорь Воронин",
+    "orig": "Igor Voronin"
+   },
+   {
+    "ru": "Дмитрий Дроздов",
+    "orig": "Dmitry Drozdov"
+   },
+   {
+    "ru": "Михаил Воронин",
+    "orig": "Mikhail Voronin"
+   },
+   {
+    "ru": "Мария Власова",
+    "orig": "Maria Vlasova"
+   },
+   {
+    "ru": "Тамара Куликова",
+    "orig": "Tamara Kulikova"
+   },
+   {
+    "ru": "Лев Комаров",
+    "orig": "Lev Komarov"
+   },
+   {
+    "ru": "Мария Мельникова",
+    "orig": "Maria Melnikova"
+   },
+   {
+    "ru": "Дмитрий Широков",
+    "orig": "Dmitry Shirokov"
+   },
+   {
+    "ru": "Сергей Руднев",
+    "orig": "Sergey Rudnev"
+   },
+   {
+    "ru": "Иван Данилов",
+    "orig": "Ivan Danilov"
+   },
+   {
+    "ru": "Анна Орлова",
+    "orig": "Anna Orlova"
+   },
+   {
+    "ru": "Ольга Соколова",
+    "orig": "Olga Sokolova"
+   },
+   {
+    "ru": "Николай Лазарев",
+    "orig": "Nikolay Lazarev"
+   },
+   {
+    "ru": "Елена Широкова",
+    "orig": "Elena Shirokova"
+   },
+   {
+    "ru": "Иван Громов",
+    "orig": "Ivan Gromov"
+   },
+   {
+    "ru": "Галина Зайцева",
+    "orig": "Galina Zaytseva"
+   },
+   {
+    "ru": "Мария Воронина",
+    "orig": "Maria Voronina"
+   },
+   {
+    "ru": "Виктор Лазарев",
+    "orig": "Viktor Lazarev"
+   },
+   {
+    "ru": "Андрей Лазарев",
+    "orig": "Andrey Lazarev"
+   },
+   {
+    "ru": "Георгий Комаров",
+    "orig": "Georgy Komarov"
+   },
+   {
+    "ru": "Виктор Широков",
+    "orig": "Viktor Shirokov"
+   },
+   {
+    "ru": "Иван Дроздов",
+    "orig": "Ivan Drozdov"
+   },
+   {
+    "ru": "Игорь Титов",
+    "orig": "Igor Titov"
+   },
+   {
+    "ru": "Виктор Комаров",
+    "orig": "Viktor Komarov"
+   },
+   {
+    "ru": "Игорь Крылов",
+    "orig": "Igor Krylov"
+   },
+   {
+    "ru": "Анна Комарова",
+    "orig": "Anna Komarova"
+   },
+   {
+    "ru": "Андрей Зайцев",
+    "orig": "Andrey Zaytsev"
+   },
+   {
+    "ru": "Ольга Власова",
+    "orig": "Olga Vlasova"
+   },
+   {
+    "ru": "Галина Широкова",
+    "orig": "Galina Shirokova"
+   },
+   {
+    "ru": "Андрей Назаров",
+    "orig": "Andrey Nazarov"
+   },
+   {
+    "ru": "Тамара Назарова",
+    "orig": "Tamara Nazarova"
+   },
+   {
+    "ru": "Борис Орлов",
+    "orig": "Boris Orlov"
+   },
+   {
+    "ru": "Валентина Титова",
+    "orig": "Valentina Titova"
+   },
+   {
+    "ru": "Ольга Дроздова",
+    "orig": "Olga Drozdova"
+   },
+   {
+    "ru": "Виктор Мельников",
+    "orig": "Viktor Melnikov"
+   },
+   {
+    "ru": "Борис Данилов",
+    "orig": "Boris Danilov"
+   },
+   {
+    "ru": "Пётр Захаров",
+    "orig": "Pyotr Zakharov"
+   },
+   {
+    "ru": "Валентина Руднева",
+    "orig": "Valentina Rudneva"
+   },
+   {
+    "ru": "Ольга Лазарева",
+    "orig": "Olga Lazareva"
+   },
+   {
+    "ru": "Виктор Захаров",
+    "orig": "Viktor Zakharov"
+   },
+   {
+    "ru": "Лев Воронин",
+    "orig": "Lev Voronin"
+   },
+   {
+    "ru": "Сергей Титов",
+    "orig": "Sergey Titov"
+   },
+   {
+    "ru": "Валентина Белова",
+    "orig": "Valentina Belova"
+   },
+   {
+    "ru": "Андрей Данилов",
+    "orig": "Andrey Danilov"
+   },
+   {
+    "ru": "Анна Зайцева",
+    "orig": "Anna Zaytseva"
+   },
+   {
+    "ru": "Алексей Фролов",
+    "orig": "Alexey Frolov"
+   },
+   {
+    "ru": "Виктор Орлов",
+    "orig": "Viktor Orlov"
+   },
+   {
+    "ru": "Андрей Руднев",
+    "orig": "Andrey Rudnev"
+   },
+   {
+    "ru": "Николай Белов",
+    "orig": "Nikolay Belov"
+   },
+   {
+    "ru": "Лев Крылов",
+    "orig": "Lev Krylov"
+   },
+   {
+    "ru": "Андрей Крылов",
+    "orig": "Andrey Krylov"
+   },
+   {
+    "ru": "Андрей Громов",
+    "orig": "Andrey Gromov"
+   },
+   {
+    "ru": "Елена Соколова",
+    "orig": "Elena Sokolova"
+   },
+   {
+    "ru": "Михаил Комаров",
+    "orig": "Mikhail Komarov"
+   },
+   {
+    "ru": "Лев Соколов",
+    "orig": "Lev Sokolov"
+   },
+   {
+    "ru": "Елена Куликова",
+    "orig": "Elena Kulikova"
+   },
+   {
+    "ru": "Мария Комарова",
+    "orig": "Maria Komarova"
+   },
+   {
+    "ru": "Николай Соколов",
+    "orig": "Nikolay Sokolov"
+   },
+   {
+    "ru": "Дмитрий Данилов",
+    "orig": "Dmitry Danilov"
+   },
+   {
+    "ru": "Георгий Широков",
+    "orig": "Georgy Shirokov"
+   },
+   {
+    "ru": "Сергей Орлов",
+    "orig": "Sergey Orlov"
+   },
+   {
+    "ru": "Иван Фролов",
+    "orig": "Ivan Frolov"
+   },
+   {
+    "ru": "Валентина Лазарева",
+    "orig": "Valentina Lazareva"
+   },
+   {
+    "ru": "Георгий Зайцев",
+    "orig": "Georgy Zaytsev"
+   },
+   {
+    "ru": "Галина Белова",
+    "orig": "Galina Belova"
+   },
+   {
+    "ru": "Мария Зайцева",
+    "orig": "Maria Zaytseva"
+   },
+   {
+    "ru": "Иван Комаров",
+    "orig": "Ivan Komarov"
+   },
+   {
+    "ru": "Валентина Комарова",
+    "orig": "Valentina Komarova"
+   },
+   {
+    "ru": "Анна Руднева",
+    "orig": "Anna Rudneva"
+   },
+   {
+    "ru": "Георгий Дроздов",
+    "orig": "Georgy Drozdov"
+   },
+   {
+    "ru": "Анна Громова",
+    "orig": "Anna Gromova"
+   },
+   {
+    "ru": "Андрей Воронин",
+    "orig": "Andrey Voronin"
+   },
+   {
+    "ru": "Анна Белова",
+    "orig": "Anna Belova"
+   },
+   {
+    "ru": "Анна Крылова",
+    "orig": "Anna Krylova"
+   },
+   {
+    "ru": "Сергей Громов",
+    "orig": "Sergey Gromov"
+   },
+   {
+    "ru": "Елена Орлова",
+    "orig": "Elena Orlova"
+   },
+   {
+    "ru": "Анна Мельникова",
+    "orig": "Anna Melnikova"
+   },
+   {
+    "ru": "Тамара Орлова",
+    "orig": "Tamara Orlova"
+   },
+   {
+    "ru": "Пётр Титов",
+    "orig": "Pyotr Titov"
+   },
+   {
+    "ru": "Виктор Куликов",
+    "orig": "Viktor Kulikov"
+   },
+   {
+    "ru": "Дмитрий Назаров",
+    "orig": "Dmitry Nazarov"
+   },
+   {
+    "ru": "Тамара Воронина",
+    "orig": "Tamara Voronina"
+   },
+   {
+    "ru": "Игорь Белов",
+    "orig": "Igor Belov"
+   },
+   {
+    "ru": "Елена Крылова",
+    "orig": "Elena Krylova"
+   },
+   {
+    "ru": "Георгий Данилов",
+    "orig": "Georgy Danilov"
+   },
+   {
+    "ru": "Виктор Белов",
+    "orig": "Viktor Belov"
+   },
+   {
+    "ru": "Тамара Комарова",
+    "orig": "Tamara Komarova"
+   },
+   {
+    "ru": "Борис Белов",
+    "orig": "Boris Belov"
+   },
+   {
+    "ru": "Ольга Фролова",
+    "orig": "Olga Frolova"
+   },
+   {
+    "ru": "Тамара Титова",
+    "orig": "Tamara Titova"
+   },
+   {
+    "ru": "Ольга Орлова",
+    "orig": "Olga Orlova"
+   },
+   {
+    "ru": "Тамара Мельникова",
+    "orig": "Tamara Melnikova"
+   },
+   {
+    "ru": "Анна Лазарева",
+    "orig": "Anna Lazareva"
+   }
+  ],
+  "робот": [
+   {
+    "ru": "Автомат-Страж",
+    "orig": "Guardian"
+   },
+   {
+    "ru": "Вольт-Сварщик",
+    "orig": "Volt Welder"
+   },
+   {
+    "ru": "Лун-Бульдозер",
+    "orig": "Moon Bulldozer"
+   },
+   {
+    "ru": "Космос-Лифтёр",
+    "orig": "Cosmos Lifter"
+   },
+   {
+    "ru": "Туман-Метеоролог",
+    "orig": "Fog Meteorologist"
+   },
+   {
+    "ru": "Комета-Пылесос",
+    "orig": "Comet Vacuum Cleaner"
+   },
+   {
+    "ru": "Котёл-Кипятильник",
+    "orig": "Boiler Boiler"
+   },
+   {
+    "ru": "Орёл-Охранник",
+    "orig": "Eagle Guard"
+   },
+   {
+    "ru": "Медведь-Дезинфектор",
+    "orig": "Bear Disinfectant"
+   },
+   {
+    "ru": "Сокол-Радиомастер",
+    "orig": "Falcon Radio Master"
+   },
+   {
+    "ru": "Автоматический сварщик-робот",
+    "orig": "Automatic Welder Robot"
+   },
+   {
+    "ru": "Бульдозер-робот 'Комбайн'",
+    "orig": "Bulldozer Robot Combine"
+   },
+   {
+    "ru": "Моющий робот 'Чистота-1000'",
+    "orig": "Cleaning Robot Cleanliness-1000"
+   },
+   {
+    "ru": "Робот-грузчик 'Кузнечик-МТ'",
+    "orig": "Lifter Robot Grasshopper-MT"
+   },
+   {
+    "ru": "Ракетная установка 'Циклон-17'",
+    "orig": "Cannon Installation Cyclone-17"
+   },
+   {
+    "ru": "Фермерский робот 'Урожай-3000'",
+    "orig": "Farming Robot Harvest-3000"
+   },
+   {
+    "ru": "Охранник-робот 'Страж-5000'",
+    "orig": "Guard Robot Warden-5000"
+   },
+   {
+    "ru": "Летающий робот-разведчик 'Грифон-2000'",
+    "orig": "Flying Scout Robot Griffin-2000"
+   },
+   {
+    "ru": "Звуковой робот-санитар 'Эхо-200'",
+    "orig": "Sound Sanitation Robot Echo-200"
+   },
+   {
+    "ru": "Медицинский робот-хирург 'Врач-300'",
+    "orig": "Medical Surgeon Robot Doctor-300"
+   },
+   {
+    "ru": "Бортовой Автоматик-74",
+    "orig": "Onboard Automatik-74"
+   },
+   {
+    "ru": "Рукавицын-3М",
+    "orig": "Rukavitsyn-3M"
+   },
+   {
+    "ru": "Дедал-9",
+    "orig": "Dedal-9"
+   },
+   {
+    "ru": "Акванавт-5У",
+    "orig": "Akvanavt-5U"
+   },
+   {
+    "ru": "Котобот-10С",
+    "orig": "Kotobot-10S"
+   },
+   {
+    "ru": "Ветерок-6Э",
+    "orig": "Veterok-6E"
+   },
+   {
+    "ru": "Молоковоз-4Т",
+    "orig": "Molokovoz-4T"
+   },
+   {
+    "ru": "Гимнаст-2Л",
+    "orig": "Gimnast-2L"
+   },
+   {
+    "ru": "Электробармук-8Н",
+    "orig": "Elektrobarmuk-8N"
+   },
+   {
+    "ru": "Комбайн-12Ф",
+    "orig": "Kombain-12F"
+   },
+   {
+    "ru": "Зубрёнок-5М",
+    "orig": "Zubrenok-5M"
+   },
+   {
+    "ru": "Самогонщик-3Б",
+    "orig": "Samogonshchik-3B"
+   },
+   {
+    "ru": "Радионяня-7И",
+    "orig": "Radionyanya-7I"
+   },
+   {
+    "ru": "Паровозик-4Х",
+    "orig": "Parovozik-4H"
+   },
+   {
+    "ru": "Стражник-9У",
+    "orig": "Strazhnik-9U"
+   },
+   {
+    "ru": "Подберезовик-6П",
+    "orig": "Podberesovik-6P"
+   },
+   {
+    "ru": "Пылесос-8К",
+    "orig": "Pylesos-8K"
+   },
+   {
+    "ru": "Полевой Снаряд-3Ц",
+    "orig": "Polievoy Snaryad-3C"
+   },
+   {
+    "ru": "Меткий-5Ш",
+    "orig": "Metkyy-5SH"
+   },
+   {
+    "ru": "Пятизарядка-4Л",
+    "orig": "Pyatizarjadka-4L"
+   },
+   {
+    "ru": "Теплушка-6Э",
+    "orig": "Teplyshchka-6E"
+   },
+   {
+    "ru": "Пулеметчик-3Я",
+    "orig": "Pulemetchik-3YA"
+   },
+   {
+    "ru": "Труженик-501",
+    "orig": "Worker-501"
+   },
+   {
+    "ru": "Диспетчер-742",
+    "orig": "Dispatcher-742"
+   },
+   {
+    "ru": "Сигналист-М22",
+    "orig": "Signalman-M22"
+   },
+   {
+    "ru": "Наводчик-2К",
+    "orig": "Aimman-2K"
+   },
+   {
+    "ru": "Метеоролог-К2",
+    "orig": "Meteorologist-K2"
+   },
+   {
+    "ru": "Гармонистратор-301",
+    "orig": "Harmonizer-301"
+   },
+   {
+    "ru": "Контролер-У1",
+    "orig": "Controller-U1"
+   },
+   {
+    "ru": "Энергооператор-В6",
+    "orig": "EnergyOperator-V6"
+   },
+   {
+    "ru": "Лесник-100",
+    "orig": "Forester-100"
+   },
+   {
+    "ru": "Механизатор-Т1",
+    "orig": "Mechanist-T1"
+   },
+   {
+    "ru": "Зоолог-Г3",
+    "orig": "Zoologist-G3"
+   },
+   {
+    "ru": "Радиатор-П7",
+    "orig": "Radiator-P7"
+   },
+   {
+    "ru": "Акушер-Б2",
+    "orig": "Midwife-B2"
+   },
+   {
+    "ru": "Пилот-СВ3",
+    "orig": "Pilot-SV3"
+   },
+   {
+    "ru": "Фонарь-А7",
+    "orig": "Lamp-A7"
+   },
+   {
+    "ru": "Приборщик-Х1",
+    "orig": "InstrumentMan-X1"
+   },
+   {
+    "ru": "Тепловизор-Ф2",
+    "orig": "ThermalVisor-F2"
+   },
+   {
+    "ru": "Лаборант-Д5",
+    "orig": "LabAssistant-D5"
+   },
+   {
+    "ru": "Индуктор-О1",
+    "orig": "Inducer-O1"
+   },
+   {
+    "ru": "Исследователь-Я3",
+    "orig": "Researcher-Y3"
+   },
+   {
+    "ru": "Эксплуатационник-З4",
+    "orig": "Operative-Z4"
+   },
+   {
+    "ru": "Автоматчик-Р2",
+    "orig": "Automaton-R2"
+   },
+   {
+    "ru": "Трансформатор-И8",
+    "orig": "Transformer-I8"
+   },
+   {
+    "ru": "Страж",
+    "orig": "Guard"
+   },
+   {
+    "ru": "Дозорный",
+    "orig": "Sentinel"
+   },
+   {
+    "ru": "Помощник",
+    "orig": "Helper"
+   },
+   {
+    "ru": "Курьер",
+    "orig": "Courier"
+   },
+   {
+    "ru": "Монтажник",
+    "orig": "Assembler"
+   },
+   {
+    "ru": "Грузчик",
+    "orig": "Loader"
+   },
+   {
+    "ru": "Садовник",
+    "orig": "Gardener"
+   },
+   {
+    "ru": "Дворник",
+    "orig": "Sweeper"
+   },
+   {
+    "ru": "Почтальон",
+    "orig": "Postman"
+   },
+   {
+    "ru": "Крановщик",
+    "orig": "Crane Operator"
+   },
+   {
+    "ru": "Бригадир",
+    "orig": "Foreman"
+   },
+   {
+    "ru": "Лаборант",
+    "orig": "Lab Assistant"
+   },
+   {
+    "ru": "Наладчик",
+    "orig": "Adjuster"
+   },
+   {
+    "ru": "Сборщик",
+    "orig": "Collector"
+   },
+   {
+    "ru": "Обходчик",
+    "orig": "Patroller"
+   },
+   {
+    "ru": "Проходчик",
+    "orig": "Tunneler"
+   },
+   {
+    "ru": "Подносчик",
+    "orig": "Carrier"
+   },
+   {
+    "ru": "Разведчик",
+    "orig": "Scout"
+   },
+   {
+    "ru": "Копатель",
+    "orig": "Digger"
+   },
+   {
+    "ru": "Кочегар",
+    "orig": "Stoker"
+   },
+   {
+    "ru": "Токарь",
+    "orig": "Turner"
+   },
+   {
+    "ru": "Плотник",
+    "orig": "Carpenter"
+   },
+   {
+    "ru": "Слесарь",
+    "orig": "Fitter"
+   },
+   {
+    "ru": "Электрик",
+    "orig": "Electrician"
+   },
+   {
+    "ru": "Маляр",
+    "orig": "Painter"
+   },
+   {
+    "ru": "Ткач",
+    "orig": "Weaver"
+   },
+   {
+    "ru": "Кладовщик",
+    "orig": "Storekeeper"
+   },
+   {
+    "ru": "Диспетчер",
+    "orig": "Dispatcher"
+   },
+   {
+    "ru": "Связист",
+    "orig": "Signalman"
+   },
+   {
+    "ru": "Санитар",
+    "orig": "Orderly"
+   },
+   {
+    "ru": "Пожарный",
+    "orig": "Fireman"
+   },
+   {
+    "ru": "Шахтёр",
+    "orig": "Miner"
+   },
+   {
+    "ru": "Лесник",
+    "orig": "Forester"
+   },
+   {
+    "ru": "Пахарь",
+    "orig": "Plowman"
+   },
+   {
+    "ru": "Косарь",
+    "orig": "Mower"
+   },
+   {
+    "ru": "Сторож",
+    "orig": "Watchman"
+   },
+   {
+    "ru": "Поводырь",
+    "orig": "Guide"
+   },
+   {
+    "ru": "Грач",
+    "orig": "Rook"
+   },
+   {
+    "ru": "Стриж",
+    "orig": "Swift"
+   },
+   {
+    "ru": "Сокол",
+    "orig": "Falcon"
+   },
+   {
+    "ru": "Барсук",
+    "orig": "Badger"
+   },
+   {
+    "ru": "Хомяк",
+    "orig": "Hamster"
+   },
+   {
+    "ru": "Тушканчик",
+    "orig": "Jerboa"
+   },
+   {
+    "ru": "Енот",
+    "orig": "Raccoon"
+   },
+   {
+    "ru": "Мамонт",
+    "orig": "Mammoth"
+   },
+   {
+    "ru": "Лось",
+    "orig": "Elk"
+   },
+   {
+    "ru": "Сурок",
+    "orig": "Marmot"
+   },
+   {
+    "ru": "Бобёр",
+    "orig": "Beaver"
+   },
+   {
+    "ru": "Тюлень",
+    "orig": "Seal"
+   },
+   {
+    "ru": "Кузнец",
+    "orig": "Smith"
+   }
+  ],
+  "существо": [
+   {
+    "ru": "Кровавый гриб",
+    "orig": "Blood Mushroom"
+   },
+   {
+    "ru": "Гниющий гигант",
+    "orig": "Rotting Giant"
+   },
+   {
+    "ru": "Мутант-рыбачиха",
+    "orig": "Mutant Fishwife"
+   },
+   {
+    "ru": "Зловещий куст",
+    "orig": "Malevolent Bush"
+   },
+   {
+    "ru": "Шипастая ящерица",
+    "orig": "Spiky Lizard"
+   },
+   {
+    "ru": "Огненный цветок",
+    "orig": "Fire Flower"
+   },
+   {
+    "ru": "Растение-кокон",
+    "orig": "Cocoon Plant"
+   },
+   {
+    "ru": "Голодная водоросль",
+    "orig": "Hungry Algae"
+   },
+   {
+    "ru": "Выродок-земледелец",
+    "orig": "Outcast Farmer"
+   },
+   {
+    "ru": "Плавучий мозг",
+    "orig": "Floating Brain"
+   },
+   {
+    "ru": "Блуждающая поросль",
+    "orig": "Wandering Saplings"
+   },
+   {
+    "ru": "Трескучий жук",
+    "orig": "Crackling Beetle"
+   },
+   {
+    "ru": "Дыхальщица",
+    "orig": "Breather"
+   },
+   {
+    "ru": "Ядовитое облако",
+    "orig": "Poisonous Cloud"
+   },
+   {
+    "ru": "Стеклянная трава",
+    "orig": "Glass Grass"
+   },
+   {
+    "ru": "Коррозийный кустарник",
+    "orig": "Corrosive Bush"
+   },
+   {
+    "ru": "Угрожающий хвощ",
+    "orig": "Threatening Horsetail"
+   },
+   {
+    "ru": "Костяная Голова",
+    "orig": "Bone Head"
+   },
+   {
+    "ru": "Мозговой Вихрь",
+    "orig": "Brain Vortex"
+   },
+   {
+    "ru": "Железное Сердце",
+    "orig": "Iron Heart"
+   },
+   {
+    "ru": "Зубастый Лист",
+    "orig": "Tooth Leaf"
+   },
+   {
+    "ru": "Гнилой Клык",
+    "orig": "Rotten Fang"
+   },
+   {
+    "ru": "Стальной Лист",
+    "orig": "Steel Leaf"
+   },
+   {
+    "ru": "Трёхглазая Пучина",
+    "orig": "Three-Eyed Trench"
+   },
+   {
+    "ru": "Лесной Осьминог",
+    "orig": "Forest Octopus"
+   },
+   {
+    "ru": "Болотный Титан",
+    "orig": "Swamp Titan"
+   },
+   {
+    "ru": "Ржавый Панцирь",
+    "orig": "Rust Shell"
+   },
+   {
+    "ru": "Электрический Шип",
+    "orig": "Electric Thorn"
+   },
+   {
+    "ru": "Слизистый Лев",
+    "orig": "Slime Lion"
+   },
+   {
+    "ru": "Коррозийный Жук",
+    "orig": "Corrosion Beetle"
+   },
+   {
+    "ru": "Огненный Череп",
+    "orig": "Fire Skull"
+   },
+   {
+    "ru": "Вязкий Кактус",
+    "orig": "Viscous Cactus"
+   },
+   {
+    "ru": "Горящий Фикус",
+    "orig": "Burning Fig Tree"
+   },
+   {
+    "ru": "Каменная Рыба",
+    "orig": "Stone Fish"
+   },
+   {
+    "ru": "Хищный Дуб",
+    "orig": "Predatory Oak"
+   },
+   {
+    "ru": "Борщевик",
+    "orig": "Hogweed"
+   },
+   {
+    "ru": "Плющ",
+    "orig": "Ivy"
+   },
+   {
+    "ru": "Росток",
+    "orig": "Sprout"
+   },
+   {
+    "ru": "Побег",
+    "orig": "Shoot"
+   },
+   {
+    "ru": "Шиповник",
+    "orig": "Briar"
+   },
+   {
+    "ru": "Лиана",
+    "orig": "Liana"
+   },
+   {
+    "ru": "Мох",
+    "orig": "Moss"
+   },
+   {
+    "ru": "Паразит",
+    "orig": "Parasite"
+   },
+   {
+    "ru": "Спора",
+    "orig": "Spore"
+   },
+   {
+    "ru": "Корень",
+    "orig": "Root"
+   },
+   {
+    "ru": "Куст",
+    "orig": "Bush"
+   },
+   {
+    "ru": "Чертополох",
+    "orig": "Thistle"
+   },
+   {
+    "ru": "Репейник",
+    "orig": "Burdock"
+   },
+   {
+    "ru": "Падальщик",
+    "orig": "Scavenger"
+   },
+   {
+    "ru": "Ползун",
+    "orig": "Crawler"
+   },
+   {
+    "ru": "Мутант",
+    "orig": "Mutant"
+   }
+  ],
+  "оружие": [
+   {
+    "ru": "Автомат Калашникова",
+    "orig": "AK-47"
+   },
+   {
+    "ru": "Гранатомет \"Шмель\"",
+    "orig": "RPG-7"
+   },
+   {
+    "ru": "Пулемет Максимус",
+    "orig": "DMR-35"
+   },
+   {
+    "ru": "Дробовик \"Ураган\"",
+    "orig": "Sawed-off Shotgun"
+   },
+   {
+    "ru": "Лазерный пистолет \"Луч\"",
+    "orig": "Laser Pistol"
+   },
+   {
+    "ru": "Ракетница \"Копье\"",
+    "orig": "Launcher 5000"
+   },
+   {
+    "ru": "Револьвер \"Арес\"",
+    "orig": "Revolver 9000"
+   },
+   {
+    "ru": "Энергетический меч \"Электра\"",
+    "orig": "Energy Sword"
+   },
+   {
+    "ru": "Зажигательная винтовка \"Пламя\"",
+    "orig": "Incendiary Rifle"
+   },
+   {
+    "ru": "Ручная пушка \"Стрела\"",
+    "orig": "Minigun"
+   },
+   {
+    "ru": "Пистолет-пулемёт \"Салют\"",
+    "orig": "Submachine Gun"
+   },
+   {
+    "ru": "Токопроводящий лук \"Эфир\"",
+    "orig": "Conductive Bow"
+   },
+   {
+    "ru": "Револьвер системы Наган",
+    "orig": "Nagant Revolver"
+   },
+   {
+    "ru": "Костыль-пистолет",
+    "orig": "Club Pistol"
+   },
+   {
+    "ru": "Гранатомёт РПГ-7",
+    "orig": "RPG-7"
+   },
+   {
+    "ru": "Бутылка с зажигательной смесью",
+    "orig": "Molotov Cocktail"
+   },
+   {
+    "ru": "Дробовик Моссберг",
+    "orig": "Mossberg Shotgun"
+   },
+   {
+    "ru": "Пулемёт Дегтярёва",
+    "orig": "Degtyarev Machine Gun"
+   },
+   {
+    "ru": "Штурмовая винтовка АЕК",
+    "orig": "AEK Assault Rifle"
+   },
+   {
+    "ru": "Газовый пистолет ИЖ-79",
+    "orig": "Izh-79 Gas Pistol"
+   },
+   {
+    "ru": "Миномёт БМ-37",
+    "orig": "BM-37 Mortar"
+   },
+   {
+    "ru": "Лопата-штык",
+    "orig": "Shovel Bayonet"
+   },
+   {
+    "ru": "Зажигательная трубка",
+    "orig": "Incendiary Tube"
+   },
+   {
+    "ru": "Стрельчатая дубинка",
+    "orig": "Spike Baton"
+   },
+   {
+    "ru": "Пневматическая пушка ПА-1",
+    "orig": "PA-1 Air Cannon"
+   },
+   {
+    "ru": "Тяжёлый дробовик Молот",
+    "orig": "Hammer Shotgun"
+   },
+   {
+    "ru": "Снайперская винтовка СВД",
+    "orig": "SVD Sniper Rifle"
+   },
+   {
+    "ru": "Противотанковая граната Ф-1",
+    "orig": "F-1 Anti-Tank Grenade"
+   },
+   {
+    "ru": "Штурмовой нож РК-3",
+    "orig": "RK-3 Combat Knife"
+   },
+   {
+    "ru": "Подствольный гранатомёт ГП-25",
+    "orig": "GP-25 Underbarrel Grenade Launcher"
+   },
+   {
+    "ru": "Оружейная цепь СМК",
+    "orig": "SMK Weapon Chain"
+   },
+   {
+    "ru": "Ручной пулемёт РПК-74",
+    "orig": "RPK-74 Light Machine Gun"
+   },
+   {
+    "ru": "Ружьё-приманка Чириков",
+    "orig": "Chirikov Decoy Gun"
+   },
+   {
+    "ru": "Сталинит (огнемет)",
+    "orig": "Stalinite Flamethrower"
+   },
+   {
+    "ru": "Зажигательный пистолет Томпсона",
+    "orig": "Thompson Incendiary Pistol"
+   },
+   {
+    "ru": "Противоотрывной молоток",
+    "orig": "Anti-Detach Hammer"
+   },
+   {
+    "ru": "Цепной меч КП-2",
+    "orig": "CP-2 Chain Sword"
+   },
+   {
+    "ru": "Лазерный карабин Л-6",
+    "orig": "L-6 Laser Rifle"
+   },
+   {
+    "ru": "Электрошокер ПМ-1",
+    "orig": "PM-1 Electroshock Device"
+   },
+   {
+    "ru": "Транквилизаторная винтовка ВП-30",
+    "orig": "VP-30 Tranquilizer Rifle"
+   }
+  ],
+  "артефакт": [
+   {
+    "ru": "Атомная рука",
+    "orig": "Atomic Hand"
+   },
+   {
+    "ru": "Ядерный модуль",
+    "orig": "Nuclear Module"
+   },
+   {
+    "ru": "Кибернетический мозг",
+    "orig": "Cyber Brain"
+   },
+   {
+    "ru": "Реакторный кожух",
+    "orig": "Reactor Casing"
+   },
+   {
+    "ru": "Механическая нога",
+    "orig": "Mechanical Leg"
+   },
+   {
+    "ru": "Мутантный фермент",
+    "orig": "Mutant Enzyme"
+   },
+   {
+    "ru": "Радиоактивный катализатор",
+    "orig": "Radioactive Catalyst"
+   },
+   {
+    "ru": "Синтезатор органики",
+    "orig": "Organic Synthesizer"
+   },
+   {
+    "ru": "Циклон-робот",
+    "orig": "Cyclone Robot"
+   },
+   {
+    "ru": "Лазерный ствол",
+    "orig": "Laser Barrel"
+   },
+   {
+    "ru": "Ракетный двигатель",
+    "orig": "Rocket Engine"
+   },
+   {
+    "ru": "Генератор антиматерии",
+    "orig": "Antimatter Generator"
+   },
+   {
+    "ru": "Боевой экзоскелет",
+    "orig": "Combat Exoskeleton"
+   },
+   {
+    "ru": "Нейронный чип",
+    "orig": "Neural Chip"
+   },
+   {
+    "ru": "Ионное оружие",
+    "orig": "Ion Weapon"
+   },
+   {
+    "ru": "Роботизированный охотник",
+    "orig": "Robotic Hunter"
+   },
+   {
+    "ru": "Ускоритель частиц",
+    "orig": "Particle Accelerator"
+   },
+   {
+    "ru": "Холодильный блок",
+    "orig": "Cooling Unit"
+   },
+   {
+    "ru": "Компьютерный терминал",
+    "orig": "Computer Terminal"
+   },
+   {
+    "ru": "Терагерцовый сканер",
+    "orig": "Terahertz Scanner"
+   },
+   {
+    "ru": "Дезинтегратор",
+    "orig": "Dissintegrator"
+   },
+   {
+    "ru": "Защитный костюм Зевс",
+    "orig": "Zeus Protective Suit"
+   },
+   {
+    "ru": "Модуль жизнеобеспечения",
+    "orig": "Life Support Module"
+   },
+   {
+    "ru": "Микроэлектронный процессор",
+    "orig": "Microelectronic Processor"
+   },
+   {
+    "ru": "Батарея усилителя сигналов",
+    "orig": "Signal Amplifier Battery"
+   },
+   {
+    "ru": "Модуль дистанционного управления",
+    "orig": "Remote Control Module"
+   },
+   {
+    "ru": "Реле безопасности автономного комплекса",
+    "orig": "Autonomous Complex Safety Relay"
+   },
+   {
+    "ru": "Микроскопический сканер частиц",
+    "orig": "Microscopic Particle Scanner"
+   },
+   {
+    "ru": "Синтезатор молекулярных цепей",
+    "orig": "Molecular Chain Synthesizer"
+   },
+   {
+    "ru": "Импульсная плазменная пушка",
+    "orig": "Impulse Plasma Cannon"
+   },
+   {
+    "ru": "Энергоемкий конденсатор",
+    "orig": "Energy Dense Capacitor"
+   },
+   {
+    "ru": "Механизм гравитационного притягивания",
+    "orig": "Gravitational Attraction Mechanism"
+   },
+   {
+    "ru": "Кристаллический детектор энергий",
+    "orig": "Crystalline Energy Detector"
+   },
+   {
+    "ru": "Циклонный реактор термоядерного синтеза",
+    "orig": "Cyclonic Fusion Reactor"
+   },
+   {
+    "ru": "Термостатируемый контейнер для реактивов",
+    "orig": "Reagent Thermostated Container"
+   },
+   {
+    "ru": "Наноэлектроды для регенерации тканей",
+    "orig": "Nanoelectrodes for Tissue Regeneration"
+   },
+   {
+    "ru": "Холодильный агрегат самоохлаждения",
+    "orig": "Self-Cooling Refrigerator Unit"
+   },
+   {
+    "ru": "Ионно-лазерный резак",
+    "orig": "Ion Laser Cutting Tool"
+   },
+   {
+    "ru": "Двигатель малой тяги на антивеществе",
+    "orig": "Antimatter Low Thrust Engine"
+   },
+   {
+    "ru": "Тепловой экран экстремальных температур",
+    "orig": "Extreme Heat Shield"
+   },
+   {
+    "ru": "Компактный модуль квантовой связи",
+    "orig": "Compact Quantum Communication Module"
+   },
+   {
+    "ru": "Резонатор частотного излучения",
+    "orig": "Frequency Radiation Resonator"
+   },
+   {
+    "ru": "Терагерцовый сканер телосложения",
+    "orig": "Terahertz Body Scanning Device"
+   },
+   {
+    "ru": "Генератор радиочастотных помех",
+    "orig": "RF Interference Generator"
+   },
+   {
+    "ru": "Защитный костюм повышенной прочности",
+    "orig": "High Strength Protective Suit"
+   },
+   {
+    "ru": "Мобильный дрон-разведчик",
+    "orig": "Mobile Scout Drone"
+   },
+   {
+    "ru": "Полимерный клей высокой адгезии",
+    "orig": "High Adhesion Polymer Glue"
+   },
+   {
+    "ru": "Разборный протез конечности",
+    "orig": "Detachable Limb Prosthesis"
+   }
+  ],
+  "локация": [
+   {
+    "ru": "Цех робототехники",
+    "orig": "Robotics Factory"
+   },
+   {
+    "ru": "Лаборатория нейромодулей",
+    "orig": "Neuromodule Lab"
+   },
+   {
+    "ru": "Участок производства боеприпасов",
+    "orig": "Ammo Production Area"
+   },
+   {
+    "ru": "Центр кибернетических исследований",
+    "orig": "Cybernetics Research Center"
+   },
+   {
+    "ru": "База хранения ядерных материалов",
+    "orig": "Nuclear Materials Storage Base"
+   },
+   {
+    "ru": "Отделение генной инженерии",
+    "orig": "Genetic Engineering Division"
+   },
+   {
+    "ru": "Завод синтетической кожи",
+    "orig": "Synthetic Skin Plant"
+   },
+   {
+    "ru": "Комплекс сборки экзоскелетов",
+    "orig": "Exoskeleton Assembly Complex"
+   },
+   {
+    "ru": "Опытная станция киборгов",
+    "orig": "Cyborg Test Station"
+   },
+   {
+    "ru": "Фабрика биоинженерных имплантатов",
+    "orig": "Bioengineered Implants Factory"
+   },
+   {
+    "ru": "Производственный участок электроники",
+    "orig": "Electronics Production Unit"
+   },
+   {
+    "ru": "Депо экспериментальных дронов",
+    "orig": "Experimental Drones Depot"
+   },
+   {
+    "ru": "Сектор тестирования реактивных систем",
+    "orig": "Reactive Systems Testing Sector"
+   },
+   {
+    "ru": "Литейный цех металлических сплавов",
+    "orig": "Metal Alloys Foundry"
+   },
+   {
+    "ru": "Технологический отдел обработки данных",
+    "orig": "Data Processing Department"
+   },
+   {
+    "ru": "Цех атомных реакторов",
+    "orig": "Atomic Reactor Plant"
+   },
+   {
+    "ru": "Лаборатория биоинженерии",
+    "orig": "Bioengineering Lab"
+   },
+   {
+    "ru": "Производственный сектор кибернетики",
+    "orig": "Cybernetics Production Sector"
+   },
+   {
+    "ru": "Завод робототехники",
+    "orig": "Robotics Factory"
+   },
+   {
+    "ru": "Сборочный участок реактивных двигателей",
+    "orig": "Reactive Engines Assembly Line"
+   },
+   {
+    "ru": "Сектор испытания киберустройств",
+    "orig": "Cyberdevice Testing Sector"
+   },
+   {
+    "ru": "Инженерный отдел ядерной безопасности",
+    "orig": "Nuclear Safety Engineering Department"
+   },
+   {
+    "ru": "Департамент генетических исследований",
+    "orig": "Genetic Research Department"
+   },
+   {
+    "ru": "Боевой испытательный полигон",
+    "orig": "Combat Test Range"
+   },
+   {
+    "ru": "Отделение испытаний взрывчатых веществ",
+    "orig": "Explosives Testing Division"
+   },
+   {
+    "ru": "Производство экспериментальных роботов",
+    "orig": "Experimental Robots Manufacturing Plant"
+   },
+   {
+    "ru": "Разработка гибридных технологий",
+    "orig": "Hybrid Technology Development"
+   },
+   {
+    "ru": "Отдел производства биороботов",
+    "orig": "Biobot Production Department"
+   },
+   {
+    "ru": "Фабрика синтеза искусственных тканей",
+    "orig": "Artificial Tissue Synthesis Factory"
+   },
+   {
+    "ru": "Центр разработки нейроинтерфейсов",
+    "orig": "Neurointerface Development Centre"
+   },
+   {
+    "ru": "Центральный вычислительный комплекс",
+    "orig": "Central Computing Complex"
+   },
+   {
+    "ru": "Участок ремонта киберустройства",
+    "orig": "Cyberdevice Repair Unit"
+   },
+   {
+    "ru": "Локация биологического тестирования",
+    "orig": "Biological Testing Location"
+   },
+   {
+    "ru": "Инновационный сектор нанотехнологий",
+    "orig": "Innovative Nanotechnology Sector"
+   },
+   {
+    "ru": "Центр развития искусственного интеллекта",
+    "orig": "Artificial Intelligence Development Centre"
+   },
+   {
+    "ru": "Атомный склад боеприпасов",
+    "orig": "Atomic Ammunition Depot"
+   },
+   {
+    "ru": "Отделение испытаний на живучесть",
+    "orig": "Survivability Testing Division"
+   },
+   {
+    "ru": "Технологический сектор автономных систем",
+    "orig": "Autonomous Systems Technological Sector"
+   },
+   {
+    "ru": "Цех",
+    "orig": "Workshop"
+   },
+   {
+    "ru": "Лаборатория",
+    "orig": "Laboratory"
+   },
+   {
+    "ru": "Склад",
+    "orig": "Warehouse"
+   },
+   {
+    "ru": "Тоннель",
+    "orig": "Tunnel"
+   },
+   {
+    "ru": "Шлюз",
+    "orig": "Airlock"
+   },
+   {
+    "ru": "Ангар",
+    "orig": "Hangar"
+   },
+   {
+    "ru": "Полигон",
+    "orig": "Test Range"
+   },
+   {
+    "ru": "Бункер",
+    "orig": "Bunker"
+   },
+   {
+    "ru": "Ферма",
+    "orig": "Farm"
+   },
+   {
+    "ru": "Теплица",
+    "orig": "Greenhouse"
+   },
+   {
+    "ru": "Насосная",
+    "orig": "Pump Room"
+   },
+   {
+    "ru": "Депо",
+    "orig": "Depot"
+   },
+   {
+    "ru": "Мост",
+    "orig": "Bridge"
+   },
+   {
+    "ru": "Станция",
+    "orig": "Station"
+   },
+   {
+    "ru": "Котельная",
+    "orig": "Boiler Room"
+   },
+   {
+    "ru": "Театр",
+    "orig": "Theatre"
+   }
+  ],
+  "организация": [
+   {
+    "ru": "Отдел технической безопасности",
+    "orig": "Technical Safety Department"
+   },
+   {
+    "ru": "Бригада кибернетических исследований",
+    "orig": "Cybernetics Research Brigade"
+   },
+   {
+    "ru": "Отряд скрытного проникновения",
+    "orig": "Stealth Penetration Squad"
+   },
+   {
+    "ru": "Служба аварийно-спасательных операций",
+    "orig": "Emergency Rescue Service"
+   },
+   {
+    "ru": "Научная группа биомеханической инженерии",
+    "orig": "Biomechanical Engineering Science Group"
+   },
+   {
+    "ru": "Отряд восстановления энергосистем",
+    "orig": "Energy Systems Restoration Squad"
+   },
+   {
+    "ru": "Отдел кибернетических исследований",
+    "orig": "Cybernetics Research Division"
+   },
+   {
+    "ru": "Бригада техноэволюции",
+    "orig": "Technological Evolution Brigade"
+   },
+   {
+    "ru": "Отряд экспериментальной механики",
+    "orig": "Experimental Mechanics Squad"
+   },
+   {
+    "ru": "Группа искусственной биологии",
+    "orig": "Artificial Biology Group"
+   },
+   {
+    "ru": "Подразделение радиоэлектронной борьбы",
+    "orig": "Radio Electronic Warfare Unit"
+   },
+   {
+    "ru": "Отдел квантовых технологий",
+    "orig": "Quantum Technologies Department"
+   },
+   {
+    "ru": "Экспедиция радиационной защиты",
+    "orig": "Radiation Protection Expedition"
+   },
+   {
+    "ru": "Секция искусственного интеллекта",
+    "orig": "Artificial Intelligence Section"
+   },
+   {
+    "ru": "Лаборатория биоинженерии",
+    "orig": "Biotechnical Engineering Laboratory"
+   },
+   {
+    "ru": "Отряд биоробототехники",
+    "orig": "Bio-robotics Squad"
+   },
+   {
+    "ru": "Отдел техноэкологии",
+    "orig": "Technological Ecology Department"
+   },
+   {
+    "ru": "Служба автоматизации производства",
+    "orig": "Production Automation Service"
+   },
+   {
+    "ru": "Бригада технического контроля",
+    "orig": "Technical Control Brigade"
+   },
+   {
+    "ru": "Отряд роботизированных систем",
+    "orig": "Robotic Systems Squad"
+   },
+   {
+    "ru": "Научная группа биотехнологий",
+    "orig": "Biotechnology Science Group"
+   },
+   {
+    "ru": "Инженерный отдел киберсистем",
+    "orig": "Cyber System Engineering Department"
+   },
+   {
+    "ru": "Отряд оборонительных систем",
+    "orig": "Defensive Systems Squad"
+   },
+   {
+    "ru": "Группа разработки протезов",
+    "orig": "Prosthetics Development Group"
+   },
+   {
+    "ru": "Подразделение анализа данных",
+    "orig": "Data Analysis Unit"
+   },
+   {
+    "ru": "Отдел проектирования гибридных машин",
+    "orig": "Hybrid Machines Design Department"
+   },
+   {
+    "ru": "Группа разработок нейросетей",
+    "orig": "Neural Networks Development Group"
+   },
+   {
+    "ru": "Отряд управления роботами",
+    "orig": "Robot Management Squad"
+   },
+   {
+    "ru": "Группа изучения робоорганизмов",
+    "orig": "Roboorganism Study Group"
+   },
+   {
+    "ru": "Отдел нанотехнологических исследований",
+    "orig": "Nanotechnology Research Department"
+   },
+   {
+    "ru": "Научная экспедиция трансмутации материи",
+    "orig": "Transmutation Matter Expedition"
+   },
+   {
+    "ru": "Отряд кибернетического оружия",
+    "orig": "Cyber Weaponry Squad"
+   },
+   {
+    "ru": "Служба мониторинга окружающей среды",
+    "orig": "Environment Monitoring Service"
+   },
+   {
+    "ru": "Отдел создания андроидов",
+    "orig": "Android Creation Department"
+   }
+  ]
+ },
+ "descriptions": {
+  "персонаж": [
+   "Высокий мужчина в сером костюме, с холодными глазами и чёткой речью.",
+   "Женщина в белом халате, улыбающаяся и дружелюбная, изучает приборы.",
+   "Короткостриженая девушка с военным рюкзаком, решительно смотрит вперёд.",
+   "Старик в очках, седые волосы, задумчиво держит карандаш над чертежами.",
+   "Мускулистый парень в рабочей форме, крепко сжимает автомат.",
+   "Хромой мужчина с протезом руки, тяжело опирается на трость.",
+   "Девушка с длинными волосами, нервно теребит медальон на шее.",
+   "Бородатый мужчина в защитных очках, увлеченно настраивает механизм.",
+   "Седая женщина в тёмном плаще, внимательно осматривает местность.",
+   "Молодой человек в спецовке, быстро шагает среди обломков.",
+   "Старый техник в потертом комбинезоне, чинит механизмы у станции",
+   "Бывший солдат с автоматом, охраняет склад боеприпасов",
+   "Женщина-ученый в белом халате, изучает образцы в лаборатории",
+   "Робот-дворецкий с изящными манерами, служит при доме директора",
+   "Инженер с инструментами, исследует обломки на пустыре",
+   "Мужчина в очках, ведет записи в архиве предприятия",
+   "Солдат в камуфляже, патрулирует периметр базы",
+   "Механик в спецовке, ремонтирует транспорт на стоянке",
+   "Учитель в форме, проводит занятия для детей сотрудников",
+   "Мутант с когтями, прячется в заброшенном здании",
+   "Старушка в платке, собирает ягоды возле фермы",
+   "Рабочий в каске, осматривает поврежденные трубы",
+   "Медсестра в униформе, оказывает помощь раненым",
+   "Парень в куртке, торгует сигаретами возле барака",
+   "Офицер в мундире, отдает приказы подчиненным",
+   "Девушка в плаще, ищет что-то среди руин города",
+   "Пожилой ученый в очках, записывает данные эксперимента",
+   "Охранник в шлеме, следит за входом на территорию завода",
+   "Ребенок в грязной одежде, играет с игрушкой рядом с домом",
+   "Страж порядка в форме, проверяет документы у прохожих",
+   "Служанка в переднике, убирает комнаты руководства",
+   "Юноша в военной форме, тренируется с оружием",
+   "Лесник в фуражке, ходит по лесу с ружьем",
+   "Лаборант в халате, готовит реактивы для опытов",
+   "Уборщица в перчатках, моет полы в коридорах комплекса",
+   "Крестьянин в сапогах, работает в поле неподалеку",
+   "Ветеран войны в шапке, вспоминает прошлое у костра",
+   "Ночной сторож в будке, следит за безопасностью территории",
+   "Работник, участвовавший в испытаниях оборудования в медицинской части. Помнит времена до аварии.",
+   "Работник, участвовавший в испытаниях оборудования в диспетчерской. Любит порядок и строгие инструкции.",
+   "Сотрудник предприятия 3826, работает в транспортном цехе. Помнит времена до аварии.",
+   "Сотрудник предприятия 3826, работает в инженерной группе. Часто шутит даже в опасной обстановке.",
+   "Специалист, который трудится в диспетчерской. Помнит времена до аварии.",
+   "Специалист, который трудится в медицинской части. Помнит времена до аварии.",
+   "Специалист, который трудится в лаборатории связи. Знает укромные проходы между корпусами.",
+   "Человек, давно работающий в транспортном цехе. Старается не привлекать внимания.",
+   "Сотрудник предприятия 3826, работает в лаборатории связи. Говорит мало, но по делу.",
+   "Сотрудник предприятия 3826, работает в ремонтной бригаде. Знает укромные проходы между корпусами.",
+   "Человек, давно работающий в ремонтной бригаде. Говорит мало, но по делу.",
+   "Работник, участвовавший в испытаниях оборудования в инженерной группе. Знает укромные проходы между корпусами.",
+   "Сотрудник предприятия 3826, работает в столовой комплекса. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в архиве. Помнит времена до аварии.",
+   "Сотрудник предприятия 3826, работает в ремонтной бригаде. Не доверяет роботам после последних сбоев.",
+   "Человек, давно работающий в архиве. Говорит мало, но по делу.",
+   "Сотрудник предприятия 3826, работает в службе безопасности. Часто шутит даже в опасной обстановке.",
+   "Сотрудник предприятия 3826, работает в лаборатории связи. Помнит времена до аварии.",
+   "Специалист, который трудится в диспетчерской. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в архиве. Часто шутит даже в опасной обстановке.",
+   "Специалист, который трудится в столовой комплекса. Старается не привлекать внимания.",
+   "Человек, давно работающий в научном отделе. Помнит времена до аварии.",
+   "Специалист, который трудится в лаборатории связи. Любит порядок и строгие инструкции.",
+   "Сотрудник предприятия 3826, работает в архиве. Часто шутит даже в опасной обстановке.",
+   "Человек, давно работающий в ремонтной бригаде. Знает укромные проходы между корпусами.",
+   "Специалист, который трудится в ремонтной бригаде. Говорит мало, но по делу.",
+   "Сотрудник предприятия 3826, работает в научном отделе. Помнит времена до аварии.",
+   "Человек, давно работающий в научном отделе. Знает укромные проходы между корпусами.",
+   "Специалист, который трудится в научном отделе. Знает укромные проходы между корпусами.",
+   "Специалист, который трудится в архиве. Часто шутит даже в опасной обстановке.",
+   "Человек, давно работающий в научном отделе. Говорит мало, но по делу.",
+   "Работник, участвовавший в испытаниях оборудования в медицинской части. Не доверяет роботам после последних сбоев.",
+   "Сотрудник предприятия 3826, работает в инженерной группе. Говорит мало, но по делу.",
+   "Специалист, который трудится в транспортном цехе. Знает укромные проходы между корпусами.",
+   "Сотрудник предприятия 3826, работает в службе безопасности. Не доверяет роботам после последних сбоев.",
+   "Специалист, который трудится в медицинской части. Не доверяет роботам после последних сбоев.",
+   "Сотрудник предприятия 3826, работает в медицинской части. Старается не привлекать внимания.",
+   "Сотрудник предприятия 3826, работает в инженерной группе. Старается не привлекать внимания.",
+   "Специалист, который трудится в ремонтной бригаде. Старается не привлекать внимания.",
+   "Специалист, который трудится в столовой комплекса. Часто шутит даже в опасной обстановке.",
+   "Человек, давно работающий в столовой комплекса. Старается не привлекать внимания.",
+   "Специалист, который трудится в архиве. Не доверяет роботам после последних сбоев.",
+   "Работник, участвовавший в испытаниях оборудования в диспетчерской. Часто шутит даже в опасной обстановке.",
+   "Сотрудник предприятия 3826, работает в архиве. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в диспетчерской. Старается не привлекать внимания.",
+   "Специалист, который трудится в ремонтной бригаде. Помнит времена до аварии.",
+   "Сотрудник предприятия 3826, работает в диспетчерской. Любит порядок и строгие инструкции.",
+   "Работник, участвовавший в испытаниях оборудования в лаборатории связи. Говорит мало, но по делу.",
+   "Сотрудник предприятия 3826, работает в медицинской части. Часто шутит даже в опасной обстановке.",
+   "Человек, давно работающий в инженерной группе. Любит порядок и строгие инструкции.",
+   "Человек, давно работающий в медицинской части. Знает укромные проходы между корпусами.",
+   "Специалист, который трудится в научном отделе. Говорит мало, но по делу.",
+   "Работник, участвовавший в испытаниях оборудования в научном отделе. Помнит времена до аварии.",
+   "Человек, давно работающий в инженерной группе. Помнит времена до аварии.",
+   "Специалист, который трудится в научном отделе. Помнит времена до аварии.",
+   "Работник, участвовавший в испытаниях оборудования в научном отделе. Часто шутит даже в опасной обстановке.",
+   "Сотрудник предприятия 3826, работает в инженерной группе. Помнит времена до аварии.",
+   "Человек, давно работающий в транспортном цехе. Говорит мало, но по делу.",
+   "Специалист, который трудится в лаборатории связи. Не доверяет роботам после последних сбоев.",
+   "Сотрудник предприятия 3826, работает в диспетчерской. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в столовой комплекса. Помнит времена до аварии.",
+   "Специалист, который трудится в ремонтной бригаде. Знает укромные проходы между корпусами.",
+   "Специалист, который трудится в инженерной группе. Любит порядок и строгие инструкции.",
+   "Человек, давно работающий в архиве. Помнит времена до аварии.",
+   "Специалист, который трудится в транспортном цехе. Не доверяет роботам после последних сбоев.",
+   "Сотрудник предприятия 3826, работает в столовой комплекса. Не доверяет роботам после последних сбоев.",
+   "Работник, участвовавший в испытаниях оборудования в инженерной группе. Любит порядок и строгие инструкции.",
+   "Работник, участвовавший в испытаниях оборудования в научном отделе. Не доверяет роботам после последних сбоев.",
+   "Человек, давно работающий в лаборатории связи. Помнит времена до аварии.",
+   "Человек, давно работающий в службе безопасности. Любит порядок и строгие инструкции.",
+   "Человек, давно работающий в инженерной группе. Говорит мало, но по делу.",
+   "Человек, давно работающий в службе безопасности. Помнит времена до аварии.",
+   "Сотрудник предприятия 3826, работает в инженерной группе. Не доверяет роботам после последних сбоев.",
+   "Работник, участвовавший в испытаниях оборудования в лаборатории связи. Знает укромные проходы между корпусами.",
+   "Человек, давно работающий в диспетчерской. Не доверяет роботам после последних сбоев.",
+   "Человек, давно работающий в архиве. Не доверяет роботам после последних сбоев.",
+   "Сотрудник предприятия 3826, работает в архиве. Любит порядок и строгие инструкции.",
+   "Человек, давно работающий в лаборатории связи. Часто шутит даже в опасной обстановке.",
+   "Работник, участвовавший в испытаниях оборудования в архиве. Старается не привлекать внимания.",
+   "Специалист, который трудится в столовой комплекса. Любит порядок и строгие инструкции.",
+   "Сотрудник предприятия 3826, работает в диспетчерской. Часто шутит даже в опасной обстановке.",
+   "Сотрудник предприятия 3826, работает в службе безопасности. Старается не привлекать внимания.",
+   "Специалист, который трудится в столовой комплекса. Помнит времена до аварии.",
+   "Человек, давно работающий в научном отделе. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в службе безопасности. Говорит мало, но по делу.",
+   "Человек, давно работающий в транспортном цехе. Часто шутит даже в опасной обстановке.",
+   "Работник, участвовавший в испытаниях оборудования в столовой комплекса. Часто шутит даже в опасной обстановке.",
+   "Работник, участвовавший в испытаниях оборудования в научном отделе. Любит порядок и строгие инструкции.",
+   "Работник, участвовавший в испытаниях оборудования в транспортном цехе. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в диспетчерской. Говорит мало, но по делу.",
+   "Сотрудник предприятия 3826, работает в транспортном цехе. Любит порядок и строгие инструкции.",
+   "Человек, давно работающий в инженерной группе. Часто шутит даже в опасной обстановке.",
+   "Работник, участвовавший в испытаниях оборудования в медицинской части. Часто шутит даже в опасной обстановке.",
+   "Специалист, который трудится в архиве. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в лаборатории связи. Старается не привлекать внимания.",
+   "Человек, давно работающий в лаборатории связи. Не доверяет роботам после последних сбоев.",
+   "Работник, участвовавший в испытаниях оборудования в службе безопасности. Помнит времена до аварии.",
+   "Специалист, который трудится в диспетчерской. Знает укромные проходы между корпусами.",
+   "Человек, давно работающий в службе безопасности. Знает укромные проходы между корпусами.",
+   "Сотрудник предприятия 3826, работает в научном отделе. Часто шутит даже в опасной обстановке.",
+   "Сотрудник предприятия 3826, работает в научном отделе. Любит порядок и строгие инструкции.",
+   "Работник, участвовавший в испытаниях оборудования в диспетчерской. Не доверяет роботам после последних сбоев.",
+   "Сотрудник предприятия 3826, работает в транспортном цехе. Знает укромные проходы между корпусами.",
+   "Сотрудник предприятия 3826, работает в медицинской части. Говорит мало, но по делу.",
+   "Работник, участвовавший в испытаниях оборудования в транспортном цехе. Говорит мало, но по делу.",
+   "Специалист, который трудится в архиве. Говорит мало, но по делу.",
+   "Сотрудник предприятия 3826, работает в медицинской части. Помнит времена до аварии.",
+   "Специалист, который трудится в транспортном цехе. Часто шутит даже в опасной обстановке.",
+   "Человек, давно работающий в транспортном цехе. Знает укромные проходы между корпусами.",
+   "Человек, давно работающий в транспортном цехе. Не доверяет роботам после последних сбоев.",
+   "Сотрудник предприятия 3826, работает в ремонтной бригаде. Говорит мало, но по делу.",
+   "Человек, давно работающий в лаборатории связи. Любит порядок и строгие инструкции.",
+   "Специалист, который трудится в службе безопасности. Знает укромные проходы между корпусами.",
+   "Человек, давно работающий в архиве. Старается не привлекать внимания.",
+   "Специалист, который трудится в диспетчерской. Часто шутит даже в опасной обстановке.",
+   "Сотрудник предприятия 3826, работает в лаборатории связи. Не доверяет роботам после последних сбоев.",
+   "Работник, участвовавший в испытаниях оборудования в лаборатории связи. Помнит времена до аварии.",
+   "Человек, давно работающий в службе безопасности. Старается не привлекать внимания.",
+   "Работник, участвовавший в испытаниях оборудования в ремонтной бригаде. Любит порядок и строгие инструкции.",
+   "Специалист, который трудится в транспортном цехе. Любит порядок и строгие инструкции."
+  ],
+  "робот": [
+   "Высокий андроид в серебристом костюме с гранатой в руке",
+   "Робот-бармен с разноцветными лампочками вместо глаз",
+   "Автоматическая пушка на колёсном шасси с пушкой вместо лица",
+   "Персональный охранник в форме офицера НКВД",
+   "Летающий робот-дрон с камерой и пулемётом",
+   "Механический охотник с рогами и дробовиком",
+   "Гуманоидный уборщик с пылесосом вместо головы",
+   "Ракетная установка на гусеничном ходу с антеннами",
+   "Робот-садовник с косой и лейкой",
+   "Железный человек с ракетными ускорителями и мечом",
+   "Робот-сварщик с мощным лазером и манипуляторами",
+   "Пылесос-охранник с вращающейся щеткой и камерой",
+   "Страж-торпедоносец с реактивными снарядами",
+   "Механический дозатор еды с лазерной подсветкой",
+   "Дорожный чистильщик с пылесосом и щетками",
+   "Гравитационный уборщик мусора с антигравитационным полем",
+   "Мобильная аптечка с автоматическим медицинским модулем",
+   "Ручной резак с режущей плазменной струей",
+   "Термостойкий робот-пожарный с углекислотным огнетушителем",
+   "Уборщик снега с ледяным соплом и щетками",
+   "Робо-гуманоид с искусственным интеллектом и функцией распознавания лиц",
+   "Разгрузчик продуктов с конвейерной лентой и сортировщиком",
+   "Телескопическая камера-наблюдатель с обзором на 360 градусов",
+   "Автоматический мусоропровод с системой сжатия отходов",
+   "Мини-бульдозер с ковшом и гидравликой",
+   "Сортировщик почты с электронной почтой и сканером штрихкодов",
+   "Полицейский робот с электрошокером и рацией",
+   "Вертикальный транспортер с автоматической загрузкой и выгрузкой",
+   "Фронтальный погрузчик с отвалом и подъемником",
+   "Подземный диггер с буровой установкой и осветительными лампами",
+   "Копировальная машина с механической рукой и печатающим устройством",
+   "Робот для подачи сигналов тревоги. Оснащён усиленными манипуляторами.",
+   "Робот для ремонта других машин. Требует регулярной смазки узлов.",
+   "Робот для ухода за теплицами. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для дежурства в коридорах комплекса. Часто встречается группами по несколько машин.",
+   "Робот для сварки металлических конструкций. Легко узнаётся по характерному гулу.",
+   "Робот для ремонта других машин. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для расчистки завалов. Уязвим для перегретых предохранителей.",
+   "Робот для дежурства в коридорах комплекса. Имеет встроенный прожектор и динамик.",
+   "Робот для перевозки сотрудников между корпусами. Использует датчики вместо глаз.",
+   "Робот для обслуживания конвейерных линий. Хорошо защищён от повреждений.",
+   "Робот для дежурства в коридорах комплекса. Использует датчики вместо глаз.",
+   "Робот для ремонта других машин. Хорошо защищён от повреждений.",
+   "Робот для уборки производственных помещений. Легко узнаётся по характерному гулу.",
+   "Робот для прокладки кабельных трасс. Хорошо защищён от повреждений.",
+   "Робот для перевозки сотрудников между корпусами. Хорошо защищён от повреждений.",
+   "Робот для монтажа панелей и перекрытий. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для сортировки деталей на складе. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для обслуживания конвейерных линий. Реагирует на команды Коллектива.",
+   "Робот для дежурства в коридорах комплекса. Уязвим для перегретых предохранителей.",
+   "Робот для перевозки сотрудников между корпусами. Двигается медленно, но очень надёжен.",
+   "Робот для ремонта других машин. Реагирует на команды Коллектива.",
+   "Робот для наблюдения за состоянием оборудования. Использует датчики вместо глаз.",
+   "Робот для помощи учёным в лабораториях. Оснащён усиленными манипуляторами.",
+   "Робот для перевозки сотрудников между корпусами. Умеет быстро менять режим работы.",
+   "Робот для прокладки кабельных трасс. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для дежурства в коридорах комплекса. Легко узнаётся по характерному гулу.",
+   "Робот для обработки почвы на полях. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для работы в шахтах и тоннелях. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для ремонта других машин. Часто встречается группами по несколько машин.",
+   "Робот для прокладки кабельных трасс. Уязвим для перегретых предохранителей.",
+   "Робот для работы в шахтах и тоннелях. Оснащён усиленными манипуляторами.",
+   "Робот для обслуживания конвейерных линий. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для ремонта других машин. Оснащён усиленными манипуляторами.",
+   "Робот для разведки на открытой местности. Умеет быстро менять режим работы.",
+   "Робот для подачи сигналов тревоги. Использует датчики вместо глаз.",
+   "Робот для сварки металлических конструкций. Реагирует на команды Коллектива.",
+   "Робот для охраны периметра предприятия. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для помощи учёным в лабораториях. Реагирует на команды Коллектива.",
+   "Робот для охраны периметра предприятия. Уязвим для перегретых предохранителей.",
+   "Робот для ухода за теплицами. Работает от компактного реактора.",
+   "Робот для монтажа панелей и перекрытий. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для монтажа панелей и перекрытий. Работает от компактного реактора.",
+   "Робот для охраны периметра предприятия. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для обработки почвы на полях. Уязвим для перегретых предохранителей.",
+   "Робот для ремонта других машин. Работает от компактного реактора.",
+   "Робот для ухода за теплицами. Легко узнаётся по характерному гулу.",
+   "Робот для разведки на открытой местности. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для перевозки сотрудников между корпусами. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для уборки производственных помещений. Реагирует на команды Коллектива.",
+   "Робот для помощи учёным в лабораториях. Двигается медленно, но очень надёжен.",
+   "Робот для доставки инструмента в цеха. Работает от компактного реактора.",
+   "Робот для сварки металлических конструкций. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для помощи учёным в лабораториях. Использует датчики вместо глаз.",
+   "Робот для монтажа панелей и перекрытий. Оснащён усиленными манипуляторами.",
+   "Робот для переноски тяжёлых грузов. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для наблюдения за состоянием оборудования. Требует регулярной смазки узлов.",
+   "Робот для сортировки деталей на складе. Уязвим для перегретых предохранителей.",
+   "Робот для обработки почвы на полях. Легко узнаётся по характерному гулу.",
+   "Робот для переноски тяжёлых грузов. Умеет быстро менять режим работы.",
+   "Робот для ухода за теплицами. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для сортировки деталей на складе. Оснащён усиленными манипуляторами.",
+   "Робот для работы в шахтах и тоннелях. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для монтажа панелей и перекрытий. Реагирует на команды Коллектива.",
+   "Робот для сварки металлических конструкций. Работает от компактного реактора.",
+   "Робот для обработки почвы на полях. Требует регулярной смазки узлов.",
+   "Робот для монтажа панелей и перекрытий. Требует регулярной смазки узлов.",
+   "Робот для переноски тяжёлых грузов. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для наблюдения за состоянием оборудования. Часто встречается группами по несколько машин.",
+   "Робот для обработки почвы на полях. Оснащён усиленными манипуляторами.",
+   "Робот для наблюдения за состоянием оборудования. Хорошо защищён от повреждений.",
+   "Робот для наблюдения за состоянием оборудования. Имеет встроенный прожектор и динамик.",
+   "Робот для сортировки деталей на складе. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для обслуживания конвейерных линий. Часто встречается группами по несколько машин.",
+   "Робот для доставки инструмента в цеха. Уязвим для перегретых предохранителей.",
+   "Робот для сортировки деталей на складе. Имеет встроенный прожектор и динамик.",
+   "Робот для уборки производственных помещений. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для охраны периметра предприятия. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для сортировки деталей на складе. Двигается медленно, но очень надёжен.",
+   "Робот для обслуживания конвейерных линий. Двигается медленно, но очень надёжен.",
+   "Робот для сортировки деталей на складе. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для подачи сигналов тревоги. Двигается медленно, но очень надёжен.",
+   "Робот для уборки производственных помещений. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для перевозки сотрудников между корпусами. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для подачи сигналов тревоги. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для ремонта других машин. Двигается медленно, но очень надёжен.",
+   "Робот для наблюдения за состоянием оборудования. Уязвим для перегретых предохранителей.",
+   "Робот для сортировки деталей на складе. Использует датчики вместо глаз.",
+   "Робот для прокладки кабельных трасс. Реагирует на команды Коллектива.",
+   "Робот для наблюдения за состоянием оборудования. Работает от компактного реактора.",
+   "Робот для ремонта других машин. Уязвим для перегретых предохранителей.",
+   "Робот для прокладки кабельных трасс. Часто встречается группами по несколько машин.",
+   "Робот для подачи сигналов тревоги. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для помощи учёным в лабораториях. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для обслуживания конвейерных линий. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для переноски тяжёлых грузов. Легко узнаётся по характерному гулу.",
+   "Робот для монтажа панелей и перекрытий. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для подачи сигналов тревоги. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для сварки металлических конструкций. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для расчистки завалов. Работает от компактного реактора.",
+   "Робот для дежурства в коридорах комплекса. Реагирует на команды Коллектива.",
+   "Робот для сварки металлических конструкций. Умеет быстро менять режим работы.",
+   "Робот для монтажа панелей и перекрытий. Часто встречается группами по несколько машин.",
+   "Робот для доставки инструмента в цеха. Хорошо защищён от повреждений.",
+   "Робот для обслуживания конвейерных линий. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для сварки металлических конструкций. Хорошо защищён от повреждений.",
+   "Робот для охраны периметра предприятия. Часто встречается группами по несколько машин.",
+   "Робот для монтажа панелей и перекрытий. Умеет быстро менять режим работы.",
+   "Робот для дежурства в коридорах комплекса. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для помощи учёным в лабораториях. Умеет быстро менять режим работы.",
+   "Робот для прокладки кабельных трасс. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для разведки на открытой местности. Работает от компактного реактора.",
+   "Робот для наблюдения за состоянием оборудования. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для разведки на открытой местности. Часто встречается группами по несколько машин.",
+   "Робот для наблюдения за состоянием оборудования. Легко узнаётся по характерному гулу.",
+   "Робот для работы в шахтах и тоннелях. Реагирует на команды Коллектива.",
+   "Робот для переноски тяжёлых грузов. Оснащён усиленными манипуляторами.",
+   "Робот для переноски тяжёлых грузов. Двигается медленно, но очень надёжен.",
+   "Робот для подачи сигналов тревоги. Имеет встроенный прожектор и динамик.",
+   "Робот для уборки производственных помещений. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для расчистки завалов. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для дежурства в коридорах комплекса. Умеет быстро менять режим работы.",
+   "Робот для переноски тяжёлых грузов. Работает от компактного реактора.",
+   "Робот для сварки металлических конструкций. Оснащён усиленными манипуляторами.",
+   "Робот для расчистки завалов. После сбоя иногда ведёт себя агрессивно.",
+   "Робот для наблюдения за состоянием оборудования. Оснащён усиленными манипуляторами.",
+   "Робот для уборки производственных помещений. Требует регулярной смазки узлов.",
+   "Робот для сварки металлических конструкций. Двигается медленно, но очень надёжен.",
+   "Робот для монтажа панелей и перекрытий. Использует датчики вместо глаз.",
+   "Робот для перевозки сотрудников между корпусами. Уязвим для перегретых предохранителей.",
+   "Робот для охраны периметра предприятия. Легко узнаётся по характерному гулу.",
+   "Робот для доставки инструмента в цеха. Использует датчики вместо глаз.",
+   "Робот для монтажа панелей и перекрытий. Имеет встроенный прожектор и динамик.",
+   "Робот для дежурства в коридорах комплекса. Хорошо защищён от повреждений.",
+   "Робот для расчистки завалов. Требует регулярной смазки узлов.",
+   "Робот для сварки металлических конструкций. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для работы в шахтах и тоннелях. Уязвим для перегретых предохранителей.",
+   "Робот для разведки на открытой местности. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для обслуживания конвейерных линий. Работает от компактного реактора.",
+   "Робот для подачи сигналов тревоги. Требует регулярной смазки узлов.",
+   "Робот для обслуживания конвейерных линий. Умеет быстро менять режим работы.",
+   "Робот для дежурства в коридорах комплекса. Защитное покрытие легко повредить острыми предметами.",
+   "Робот для помощи учёным в лабораториях. Уязвим для перегретых предохранителей.",
+   "Робот для обработки почвы на полях. Корпус рассчитан на работу при сильном морозе.",
+   "Робот для ухода за теплицами. Хорошо защищён от повреждений.",
+   "Робот для подачи сигналов тревоги. Часто встречается группами по несколько машин.",
+   "Робот для монтажа панелей и перекрытий. Легко узнаётся по характерному гулу.",
+   "Робот для работы в шахтах и тоннелях. Сильно изношен, но продолжает выполнять задачу.",
+   "Робот для перевозки сотрудников между корпусами. Оснащён усиленными манипуляторами.",
+   "Робот для ремонта других машин. Умеет быстро менять режим работы.",
+   "Робот для работы в шахтах и тоннелях. Имеет встроенный прожектор и динамик."
+  ],
+  "существо": [
+   "Хромой Механик — механический человек с протезом ноги",
+   "Железная Леди — робот в женской форме, вооружена пистолетом",
+   "Гигантский Робот — массивное создание с молотом",
+   "Бегущий Призрак — призрачная фигура, преследующая игрока",
+   "Злобный Бульдог — агрессивный робот с собачьей головой",
+   "Гигантский робот с тремя руками и пулеметами",
+   "Мутант в форме человеческой руки с когтями",
+   "Роботизированная собака с пушистым мехом и лазерной пушкой",
+   "Жуткая тварь с лицом человека и телом волка",
+   "Бронированный человекоподобный монстр с огнеметом",
+   "Хищник с крыльями летучей мыши и когтистыми лапами",
+   "Механический паук с острыми клыками и ядовитыми шипами",
+   "Зловещий робот-гуманоид с лазерами вместо глаз",
+   "Огромный механический червь с мощными челюстями",
+   "Прыгучая тварь с крюком на руке и реактивным ранцем",
+   "Мутировавший организм, обнаруженный в районе складских помещений. Быстро растёт и восстанавливается.",
+   "Опасное создание, выросшее неподалёку от сточных каналов. Выделяет едкие вещества.",
+   "Мутировавший организм, обнаруженный в районе сточных каналов. Нападает при приближении на близкое расстояние.",
+   "Агрессивная форма жизни, найденная возле заброшенных теплиц. Размножается спорами.",
+   "Опасное создание, выросшее неподалёку от складских помещений. Прячется среди обычных растений.",
+   "Растительный мутант, живущий вблизи сточных каналов. Выделяет едкие вещества.",
+   "Агрессивная форма жизни, найденная возле сточных каналов. Реагирует на шум и свет.",
+   "Растительный мутант, живущий вблизи заброшенных теплиц. Прячется среди обычных растений.",
+   "Растительный мутант, живущий вблизи старой насосной. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи лабораторных корпусов. Реагирует на шум и свет.",
+   "Мутировавший организм, обнаруженный в районе старой насосной. Реагирует на шум и свет.",
+   "Мутировавший организм, обнаруженный в районе лабораторных корпусов. Реагирует на шум и свет.",
+   "Растительный мутант, живущий вблизи складских помещений. Прячется среди обычных растений.",
+   "Агрессивная форма жизни, найденная возле подземных тоннелей. Нападает при приближении на близкое расстояние.",
+   "Растительный мутант, живущий вблизи заброшенных теплиц. Слабо поддаётся обычному оружию.",
+   "Опасное создание, выросшее неподалёку от разрушенной фермы. Реагирует на шум и свет.",
+   "Агрессивная форма жизни, найденная возле лабораторных корпусов. Реагирует на шум и свет.",
+   "Опасное создание, выросшее неподалёку от подземных тоннелей. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле лесного участка. Реагирует на шум и свет.",
+   "Агрессивная форма жизни, найденная возле подземных тоннелей. Слабо поддаётся обычному оружию.",
+   "Агрессивная форма жизни, найденная возле подземных тоннелей. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле лесного участка. Прячется среди обычных растений.",
+   "Мутировавший организм, обнаруженный в районе старой насосной. Быстро растёт и восстанавливается.",
+   "Мутировавший организм, обнаруженный в районе разрушенной фермы. Реагирует на шум и свет.",
+   "Агрессивная форма жизни, найденная возле разрушенной фермы. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле подземных тоннелей. Прячется среди обычных растений.",
+   "Агрессивная форма жизни, найденная возле заброшенных теплиц. Реагирует на шум и свет.",
+   "Опасное создание, выросшее неподалёку от лабораторных корпусов. Реагирует на шум и свет.",
+   "Агрессивная форма жизни, найденная возле сточных каналов. Слабо поддаётся обычному оружию.",
+   "Растительный мутант, живущий вблизи складских помещений. Реагирует на шум и свет.",
+   "Мутировавший организм, обнаруженный в районе сточных каналов. Реагирует на шум и свет.",
+   "Мутировавший организм, обнаруженный в районе разрушенной фермы. Размножается спорами.",
+   "Растительный мутант, живущий вблизи складских помещений. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле лесного участка. Быстро растёт и восстанавливается.",
+   "Мутировавший организм, обнаруженный в районе разрушенной фермы. Выделяет едкие вещества.",
+   "Опасное создание, выросшее неподалёку от складских помещений. Слабо поддаётся обычному оружию.",
+   "Растительный мутант, живущий вблизи сточных каналов. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от старой насосной. Реагирует на шум и свет.",
+   "Мутировавший организм, обнаруженный в районе лабораторных корпусов. Быстро растёт и восстанавливается.",
+   "Агрессивная форма жизни, найденная возле складских помещений. Размножается спорами.",
+   "Мутировавший организм, обнаруженный в районе лесного участка. Слабо поддаётся обычному оружию.",
+   "Мутировавший организм, обнаруженный в районе заброшенных теплиц. Размножается спорами.",
+   "Мутировавший организм, обнаруженный в районе старой насосной. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле разрушенной фермы. Реагирует на шум и свет.",
+   "Мутировавший организм, обнаруженный в районе подземных тоннелей. Быстро растёт и восстанавливается.",
+   "Опасное создание, выросшее неподалёку от подземных тоннелей. Выделяет едкие вещества.",
+   "Опасное создание, выросшее неподалёку от разрушенной фермы. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от старой насосной. Быстро растёт и восстанавливается.",
+   "Мутировавший организм, обнаруженный в районе подземных тоннелей. Нападает при приближении на близкое расстояние.",
+   "Опасное создание, выросшее неподалёку от лабораторных корпусов. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи лабораторных корпусов. Слабо поддаётся обычному оружию.",
+   "Мутировавший организм, обнаруженный в районе заброшенных теплиц. Выделяет едкие вещества.",
+   "Опасное создание, выросшее неподалёку от заброшенных теплиц. Прячется среди обычных растений.",
+   "Агрессивная форма жизни, найденная возле заброшенных теплиц. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи старой насосной. Нападает при приближении на близкое расстояние.",
+   "Мутировавший организм, обнаруженный в районе лесного участка. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от складских помещений. Быстро растёт и восстанавливается.",
+   "Мутировавший организм, обнаруженный в районе подземных тоннелей. Размножается спорами.",
+   "Опасное создание, выросшее неподалёку от лесного участка. Нападает при приближении на близкое расстояние.",
+   "Растительный мутант, живущий вблизи старой насосной. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле разрушенной фермы. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от сточных каналов. Прячется среди обычных растений.",
+   "Мутировавший организм, обнаруженный в районе разрушенной фермы. Слабо поддаётся обычному оружию.",
+   "Растительный мутант, живущий вблизи лесного участка. Реагирует на шум и свет.",
+   "Агрессивная форма жизни, найденная возле разрушенной фермы. Слабо поддаётся обычному оружию.",
+   "Мутировавший организм, обнаруженный в районе разрушенной фермы. Нападает при приближении на близкое расстояние.",
+   "Мутировавший организм, обнаруженный в районе лесного участка. Нападает при приближении на близкое расстояние.",
+   "Растительный мутант, живущий вблизи разрушенной фермы. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от лабораторных корпусов. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле старой насосной. Нападает при приближении на близкое расстояние.",
+   "Агрессивная форма жизни, найденная возле складских помещений. Быстро растёт и восстанавливается.",
+   "Опасное создание, выросшее неподалёку от складских помещений. Выделяет едкие вещества.",
+   "Мутировавший организм, обнаруженный в районе подземных тоннелей. Реагирует на шум и свет.",
+   "Мутировавший организм, обнаруженный в районе заброшенных теплиц. Нападает при приближении на близкое расстояние.",
+   "Опасное создание, выросшее неподалёку от лесного участка. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от сточных каналов. Реагирует на шум и свет.",
+   "Опасное создание, выросшее неподалёку от старой насосной. Нападает при приближении на близкое расстояние.",
+   "Опасное создание, выросшее неподалёку от заброшенных теплиц. Быстро растёт и восстанавливается.",
+   "Мутировавший организм, обнаруженный в районе сточных каналов. Слабо поддаётся обычному оружию.",
+   "Растительный мутант, живущий вблизи подземных тоннелей. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи старой насосной. Прячется среди обычных растений.",
+   "Растительный мутант, живущий вблизи разрушенной фермы. Быстро растёт и восстанавливается.",
+   "Мутировавший организм, обнаруженный в районе подземных тоннелей. Выделяет едкие вещества.",
+   "Мутировавший организм, обнаруженный в районе заброшенных теплиц. Реагирует на шум и свет.",
+   "Опасное создание, выросшее неподалёку от сточных каналов. Быстро растёт и восстанавливается.",
+   "Агрессивная форма жизни, найденная возле лесного участка. Нападает при приближении на близкое расстояние.",
+   "Опасное создание, выросшее неподалёку от старой насосной. Размножается спорами.",
+   "Растительный мутант, живущий вблизи заброшенных теплиц. Выделяет едкие вещества.",
+   "Опасное создание, выросшее неподалёку от складских помещений. Реагирует на шум и свет.",
+   "Агрессивная форма жизни, найденная возле старой насосной. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от заброшенных теплиц. Реагирует на шум и свет.",
+   "Растительный мутант, живущий вблизи лесного участка. Выделяет едкие вещества.",
+   "Мутировавший организм, обнаруженный в районе заброшенных теплиц. Слабо поддаётся обычному оружию.",
+   "Растительный мутант, живущий вблизи разрушенной фермы. Размножается спорами.",
+   "Растительный мутант, живущий вблизи складских помещений. Нападает при приближении на близкое расстояние.",
+   "Мутировавший организм, обнаруженный в районе разрушенной фермы. Быстро растёт и восстанавливается.",
+   "Растительный мутант, живущий вблизи разрушенной фермы. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи лабораторных корпусов. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле складских помещений. Выделяет едкие вещества.",
+   "Мутировавший организм, обнаруженный в районе старой насосной. Прячется среди обычных растений.",
+   "Агрессивная форма жизни, найденная возле лабораторных корпусов. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от заброшенных теплиц. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи старой насосной. Быстро растёт и восстанавливается.",
+   "Растительный мутант, живущий вблизи складских помещений. Слабо поддаётся обычному оружию.",
+   "Опасное создание, выросшее неподалёку от складских помещений. Размножается спорами.",
+   "Растительный мутант, живущий вблизи подземных тоннелей. Прячется среди обычных растений.",
+   "Мутировавший организм, обнаруженный в районе лесного участка. Быстро растёт и восстанавливается.",
+   "Агрессивная форма жизни, найденная возле разрушенной фермы. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи лесного участка. Прячется среди обычных растений.",
+   "Агрессивная форма жизни, найденная возле лесного участка. Размножается спорами.",
+   "Агрессивная форма жизни, найденная возле лесного участка. Выделяет едкие вещества.",
+   "Мутировавший организм, обнаруженный в районе подземных тоннелей. Слабо поддаётся обычному оружию.",
+   "Опасное создание, выросшее неподалёку от разрушенной фермы. Слабо поддаётся обычному оружию.",
+   "Растительный мутант, живущий вблизи старой насосной. Реагирует на шум и свет.",
+   "Агрессивная форма жизни, найденная возле лабораторных корпусов. Выделяет едкие вещества.",
+   "Растительный мутант, живущий вблизи лабораторных корпусов. Прячется среди обычных растений.",
+   "Опасное создание, выросшее неподалёку от подземных тоннелей. Слабо поддаётся обычному оружию.",
+   "Опасное создание, выросшее неподалёку от разрушенной фермы. Выделяет едкие вещества.",
+   "Мутировавший организм, обнаруженный в районе складских помещений. Прячется среди обычных растений.",
+   "Агрессивная форма жизни, найденная возле заброшенных теплиц. Слабо поддаётся обычному оружию."
+  ],
+  "оружие": [
+   "Автомат АК-74У с глушителем — компактное оружие ближнего боя",
+   "Пистолет-пулемёт Шпагин — надёжное советское оружие Второй мировой",
+   "Боевая дубинка ГШ-6 — простое и эффективное средство самообороны",
+   "Револьвер Наган М1895 — классика русского револьвера начала XX века",
+   "Снайперская винтовка Мосина обр. 1891/30 — проверенное временем оружие пехоты",
+   "Дробовик ИЖ-81 — надежное ружьё для ближних дистанций",
+   "Многоствольный дробовик СМГ-3 — мощная огневая завеса в ближнем бою",
+   "Лёгкий пулемёт Дегтярёва — скорострельное оружие поддержки на поле боя",
+   "Мини-танк «Тачанка» с установленным пулемётом — передвижной огневой пункт",
+   "Антиматерия пистолет «Заря» — сверхмощное оружие будущего",
+   "Пистолет с глушителем — тихий убийца в тени",
+   "Револьвер с усиленной отдачей — мощь в компактном корпусе",
+   "Дробовик с лазерным прицелом — точность на короткой дистанции",
+   "Автомат с подствольным гранатомётом — огневая мощь и поддержка",
+   "Снайперская винтовка с оптикой — дальний выстрел с точностью",
+   "Гранатомёт с тепловым наведением — огонь издалека",
+   "Противотанковый ракетный комплекс — разрушение бронированных целей",
+   "Энергетический пистолет — луч энергии пронзает врага",
+   "Бластер-пулемёт — непрерывная волна плазмы",
+   "Магнитная пушка — притягивает и уничтожает врагов",
+   "Электрошокер — парализующий разряд тока",
+   "Импульсное ружьё — взрывной импульс разрушает цели",
+   "Коронный дробовик — тяжёлые снаряды наносят урон",
+   "Шоковая винтовка — поражение электрическим током",
+   "Лазерный автомат — световой поток прожигает броню",
+   "Зажигательный пистолет — горящий снаряд вызывает пожар",
+   "Ультразвуковой револьвер — высокочастотные волны поражают противника",
+   "Тяжёлый дробовик — сокрушительные заряды дроби",
+   "Взрывающаяся мортирка — мощный заряд разрывается вблизи врага",
+   "Акустическое оружие — звуковые волны оглушают противников",
+   "Антиматерия пистолет — микроскопические заряды аннигиляции",
+   "Оружие ближнего боя с лазером — мгновенное испарение тканей",
+   "Стреляющий молот — удар с энергией удара",
+   "Электрическая дубинка — шоковый разряд от каждого удара",
+   "Ядерный револьвер — радиоактивные заряды оставляют заражение",
+   "Магнетитовый карабин — притяжение металла для уничтожения",
+   "Опытная модель, испытанная в оружейной комнате. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в охранном посту. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в лаборатории. Звук выстрела слышен издалека.",
+   "Самодельное орудие, собранное рабочими в ремонтном цехе. Звук выстрела слышен издалека.",
+   "Опытная модель, испытанная в складе инструмента. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в охранном посту. Наносит высокий урон по роботам.",
+   "Опытная модель, испытанная в охранном посту. Можно улучшить на верстаке.",
+   "Оружие для ближнего боя, найденное в ремонтном цехе. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в охранном посту. Можно улучшить на верстаке.",
+   "Серийный образец, хранящийся в испытательном зале. Быстро изнашивается без обслуживания.",
+   "Опытная модель, испытанная в оружейной комнате. Требует аккуратного обращения.",
+   "Самодельное орудие, собранное рабочими в ремонтном цехе. Наносит высокий урон по роботам.",
+   "Оружие для ближнего боя, найденное в ремонтном цехе. Хорошо работает против мутантов.",
+   "Самодельное орудие, собранное рабочими в оружейной комнате. Можно улучшить на верстаке.",
+   "Опытная модель, испытанная в испытательном зале. Звук выстрела слышен издалека.",
+   "Самодельное орудие, собранное рабочими в испытательном зале. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в лаборатории. Быстро изнашивается без обслуживания.",
+   "Самодельное орудие, собранное рабочими в оружейной комнате. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в охранном посту. Требует аккуратного обращения.",
+   "Оружие для ближнего боя, найденное в испытательном зале. Быстро изнашивается без обслуживания.",
+   "Опытная модель, испытанная в охранном посту. Звук выстрела слышен издалека.",
+   "Оружие для ближнего боя, найденное в оружейной комнате. Быстро изнашивается без обслуживания.",
+   "Оружие для ближнего боя, найденное в лаборатории. Требует аккуратного обращения.",
+   "Серийный образец, хранящийся в испытательном зале. Хорошо работает против мутантов.",
+   "Самодельное орудие, собранное рабочими в охранном посту. Звук выстрела слышен издалека.",
+   "Опытная модель, испытанная в испытательном зале. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в испытательном зале. Требует аккуратного обращения.",
+   "Оружие для ближнего боя, найденное в складе инструмента. Хорошо работает против мутантов.",
+   "Самодельное орудие, собранное рабочими в ремонтном цехе. Хорошо работает против мутантов.",
+   "Опытная модель, испытанная в охранном посту. Наносит высокий урон по роботам.",
+   "Самодельное орудие, собранное рабочими в испытательном зале. Звук выстрела слышен издалека.",
+   "Опытная модель, испытанная в лаборатории. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в охранном посту. Хорошо работает против мутантов.",
+   "Опытная модель, испытанная в лаборатории. Наносит высокий урон по роботам.",
+   "Оружие для ближнего боя, найденное в испытательном зале. Наносит высокий урон по роботам.",
+   "Самодельное орудие, собранное рабочими в охранном посту. Быстро изнашивается без обслуживания.",
+   "Опытная модель, испытанная в ремонтном цехе. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в ремонтном цехе. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в складе инструмента. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в складе инструмента. Звук выстрела слышен издалека.",
+   "Серийный образец, хранящийся в испытательном зале. Требует аккуратного обращения.",
+   "Самодельное орудие, собранное рабочими в лаборатории. Требует аккуратного обращения.",
+   "Самодельное орудие, собранное рабочими в складе инструмента. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в ремонтном цехе. Требует аккуратного обращения.",
+   "Серийный образец, хранящийся в оружейной комнате. Требует аккуратного обращения.",
+   "Серийный образец, хранящийся в ремонтном цехе. Звук выстрела слышен издалека.",
+   "Оружие для ближнего боя, найденное в оружейной комнате. Наносит высокий урон по роботам.",
+   "Самодельное орудие, собранное рабочими в лаборатории. Можно улучшить на верстаке.",
+   "Серийный образец, хранящийся в охранном посту. Быстро изнашивается без обслуживания.",
+   "Оружие для ближнего боя, найденное в охранном посту. Звук выстрела слышен издалека.",
+   "Опытная модель, испытанная в лаборатории. Требует аккуратного обращения.",
+   "Самодельное орудие, собранное рабочими в лаборатории. Быстро изнашивается без обслуживания.",
+   "Опытная модель, испытанная в охранном посту. Требует аккуратного обращения.",
+   "Серийный образец, хранящийся в лаборатории. Требует аккуратного обращения.",
+   "Опытная модель, испытанная в ремонтном цехе. Звук выстрела слышен издалека.",
+   "Самодельное орудие, собранное рабочими в испытательном зале. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в охранном посту. Требует аккуратного обращения.",
+   "Опытная модель, испытанная в оружейной комнате. Быстро изнашивается без обслуживания.",
+   "Самодельное орудие, собранное рабочими в лаборатории. Наносит высокий урон по роботам.",
+   "Оружие для ближнего боя, найденное в ремонтном цехе. Быстро изнашивается без обслуживания.",
+   "Серийный образец, хранящийся в охранном посту. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в испытательном зале. Наносит высокий урон по роботам.",
+   "Опытная модель, испытанная в ремонтном цехе. Можно улучшить на верстаке.",
+   "Оружие для ближнего боя, найденное в лаборатории. Хорошо работает против мутантов.",
+   "Самодельное орудие, собранное рабочими в ремонтном цехе. Требует аккуратного обращения.",
+   "Опытная модель, испытанная в испытательном зале. Требует аккуратного обращения.",
+   "Самодельное орудие, собранное рабочими в складе инструмента. Требует аккуратного обращения.",
+   "Опытная модель, испытанная в складе инструмента. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в охранном посту. Быстро изнашивается без обслуживания.",
+   "Оружие для ближнего боя, найденное в испытательном зале. Можно улучшить на верстаке.",
+   "Опытная модель, испытанная в испытательном зале. Наносит высокий урон по роботам.",
+   "Самодельное орудие, собранное рабочими в испытательном зале. Требует аккуратного обращения.",
+   "Опытная модель, испытанная в испытательном зале. Быстро изнашивается без обслуживания.",
+   "Самодельное орудие, собранное рабочими в испытательном зале. Быстро изнашивается без обслуживания.",
+   "Серийный образец, хранящийся в складе инструмента. Звук выстрела слышен издалека.",
+   "Оружие для ближнего боя, найденное в складе инструмента. Требует аккуратного обращения.",
+   "Оружие для ближнего боя, найденное в охранном посту. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в лаборатории. Звук выстрела слышен издалека.",
+   "Самодельное орудие, собранное рабочими в оружейной комнате. Звук выстрела слышен издалека.",
+   "Самодельное орудие, собранное рабочими в оружейной комнате. Требует аккуратного обращения.",
+   "Оружие для ближнего боя, найденное в ремонтном цехе. Звук выстрела слышен издалека.",
+   "Оружие для ближнего боя, найденное в лаборатории. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в ремонтном цехе. Можно улучшить на верстаке.",
+   "Серийный образец, хранящийся в оружейной комнате. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в оружейной комнате. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в охранном посту. Хорошо работает против мутантов.",
+   "Самодельное орудие, собранное рабочими в оружейной комнате. Быстро изнашивается без обслуживания.",
+   "Оружие для ближнего боя, найденное в оружейной комнате. Звук выстрела слышен издалека.",
+   "Серийный образец, хранящийся в ремонтном цехе. Можно улучшить на верстаке.",
+   "Опытная модель, испытанная в охранном посту. Быстро изнашивается без обслуживания.",
+   "Оружие для ближнего боя, найденное в лаборатории. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в ремонтном цехе. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в лаборатории. Звук выстрела слышен издалека.",
+   "Опытная модель, испытанная в ремонтном цехе. Быстро изнашивается без обслуживания.",
+   "Опытная модель, испытанная в складе инструмента. Требует аккуратного обращения.",
+   "Серийный образец, хранящийся в охранном посту. Хорошо работает против мутантов.",
+   "Серийный образец, хранящийся в складе инструмента. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в лаборатории. Хорошо работает против мутантов.",
+   "Оружие для ближнего боя, найденное в испытательном зале. Хорошо работает против мутантов.",
+   "Серийный образец, хранящийся в ремонтном цехе. Требует аккуратного обращения.",
+   "Оружие для ближнего боя, найденное в складе инструмента. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в ремонтном цехе. Быстро изнашивается без обслуживания.",
+   "Оружие для ближнего боя, найденное в складе инструмента. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в ремонтном цехе. Быстро изнашивается без обслуживания.",
+   "Серийный образец, хранящийся в испытательном зале. Звук выстрела слышен издалека.",
+   "Опытная модель, испытанная в испытательном зале. Можно улучшить на верстаке.",
+   "Оружие для ближнего боя, найденное в складе инструмента. Звук выстрела слышен издалека.",
+   "Серийный образец, хранящийся в испытательном зале. Наносит высокий урон по роботам.",
+   "Опытная модель, испытанная в складе инструмента. Звук выстрела слышен издалека.",
+   "Самодельное орудие, собранное рабочими в оружейной комнате. Наносит высокий урон по роботам.",
+   "Опытная модель, испытанная в лаборатории. Можно улучшить на верстаке.",
+   "Самодельное орудие, собранное рабочими в складе инструмента. Быстро изнашивается без обслуживания.",
+   "Опытная модель, испытанная в ремонтном цехе. Требует аккуратного обращения.",
+   "Опытная модель, испытанная в складе инструмента. Можно улучшить на верстаке.",
+   "Оружие для ближнего боя, найденное в ремонтном цехе. Наносит высокий урон по роботам.",
+   "Серийный образец, хранящийся в охранном посту. Звук выстрела слышен издалека.",
+   "Серийный образец, хранящийся в складе инструмента. Быстро изнашивается без обслуживания.",
+   "Серийный образец, хранящийся в лаборатории. Быстро изнашивается без обслуживания.",
+   "Опытная модель, испытанная в оружейной комнате. Хорошо работает против мутантов.",
+   "Серийный образец, хранящийся в оружейной комнате. Наносит высокий урон по роботам."
+  ],
+  "артефакт": [
+   "Эмалевый значок с профилем Ленина",
+   "Брошь в виде шестерёнки и атомного символа",
+   "Футляр для авторучки с тайником под чернилами",
+   "Пластиковая медаль 'За трудовую доблесть'",
+   "Лакированный чемоданчик с радиопередатчиком внутри",
+   "Фотография семьи в рамке с подсветкой",
+   "Керамическая кружка с портретом Сталина на дне",
+   "Магнитофонная кассета с лекцией о будущем науки",
+   "Скульптурная композиция из металла с изображением рабочего и робота",
+   "Стеклянная пепельница с секретной кнопкой внизу",
+   "Пластина с рунами активации",
+   "Секретная схема советского андроида",
+   "Карта подземных коммуникаций",
+   "Старинный радиоприёмник с катодной лампой",
+   "Ретрофутуристический браслет связи",
+   "Термометр из нержавеющей стали с символикой 'Предприятия'",
+   "Эскиз космического корабля будущего",
+   "Легендарные часы механика завода",
+   "Устаревший рентгеновский аппарат",
+   "Редкая советская гироскопическая указка",
+   "Батарейка необычной формы с маркировкой '3F'",
+   "Утраченный рецепт советского энергетического напитка",
+   "Дневник учёного с зашифрованными записями",
+   "Антикварный советский термостат",
+   "Металлический куб с таинственной гравировкой",
+   "Набор советских химических реактивов",
+   "Фотография неизвестных учёных в лаборатории",
+   "Необычный калькулятор с подсветкой",
+   "Советский прибор для измерения времени суток",
+   "Старая книга о роботах с иллюстрациями",
+   "Образец советской бытовой техники",
+   "Разбитый экран первого советского компьютера",
+   "Остатки древней антенны связи",
+   "Коробка с инструментами механиков завода",
+   "Тихий советский транзисторный приёмник",
+   "Послуживший долго советский холодильник",
+   "Шкафчик с забытыми чертежами",
+   "Памятная медаль 'За трудовые достижения'",
+   "Находка, сделанная в разрушенном цехе. Реагирует на электрический ток.",
+   "Находка, сделанная в закрытом хранилище. Содержит данные об экспериментах.",
+   "Редкая вещь, хранившаяся в закрытом хранилище. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в подземном складе. Реагирует на электрический ток.",
+   "Редкая вещь, хранившаяся в закрытом хранилище. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в кабинете начальника смены. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в разрушенном цехе. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в кабинете начальника смены. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в тайнике охраны. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в тайнике охраны. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в тайнике охраны. Применение до конца не изучено.",
+   "Предмет, найденный в тайнике охраны. Может пригодиться для улучшения снаряжения.",
+   "Находка, сделанная в подземном складе. Может пригодиться для улучшения снаряжения.",
+   "Предмет, найденный в разрушенном цехе. Применение до конца не изучено.",
+   "Редкая вещь, хранившаяся в тайнике охраны. Содержит данные об экспериментах.",
+   "Предмет, найденный в лабораторном шкафу. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в лабораторном шкафу. Состояние хорошее, повреждений почти нет.",
+   "Предмет, найденный в лабораторном шкафу. Содержит данные об экспериментах.",
+   "Находка, сделанная в подземном складе. Реагирует на электрический ток.",
+   "Редкая вещь, хранившаяся в разрушенном цехе. Реагирует на электрический ток.",
+   "Находка, сделанная в лабораторном шкафу. Реагирует на электрический ток.",
+   "Лабораторный образец, оставленный в кабинете начальника смены. Может пригодиться для улучшения снаряжения.",
+   "Предмет, найденный в разрушенном цехе. Реагирует на электрический ток.",
+   "Предмет, найденный в подземном складе. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в лабораторном шкафу. Реагирует на электрический ток.",
+   "Находка, сделанная в лабораторном шкафу. Может пригодиться для улучшения снаряжения.",
+   "Лабораторный образец, оставленный в разрушенном цехе. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в тайнике охраны. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в подземном складе. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в разрушенном цехе. Может пригодиться для улучшения снаряжения.",
+   "Лабораторный образец, оставленный в лабораторном шкафу. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в закрытом хранилище. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в разрушенном цехе. Применение до конца не изучено.",
+   "Предмет, найденный в кабинете начальника смены. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в закрытом хранилище. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в тайнике охраны. Реагирует на электрический ток.",
+   "Лабораторный образец, оставленный в подземном складе. Применение до конца не изучено.",
+   "Редкая вещь, хранившаяся в разрушенном цехе. Состояние хорошее, повреждений почти нет.",
+   "Предмет, найденный в лабораторном шкафу. Применение до конца не изучено.",
+   "Редкая вещь, хранившаяся в закрытом хранилище. Состояние хорошее, повреждений почти нет.",
+   "Предмет, найденный в разрушенном цехе. Состояние хорошее, повреждений почти нет.",
+   "Предмет, найденный в закрытом хранилище. Реагирует на электрический ток.",
+   "Предмет, найденный в закрытом хранилище. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в кабинете начальника смены. Применение до конца не изучено.",
+   "Лабораторный образец, оставленный в закрытом хранилище. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в кабинете начальника смены. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в лабораторном шкафу. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в разрушенном цехе. Может пригодиться для улучшения снаряжения.",
+   "Лабораторный образец, оставленный в кабинете начальника смены. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в лабораторном шкафу. Применение до конца не изучено.",
+   "Находка, сделанная в тайнике охраны. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в тайнике охраны. Применение до конца не изучено.",
+   "Находка, сделанная в лабораторном шкафу. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в кабинете начальника смены. Применение до конца не изучено.",
+   "Предмет, найденный в разрушенном цехе. Содержит данные об экспериментах.",
+   "Находка, сделанная в закрытом хранилище. Реагирует на электрический ток.",
+   "Находка, сделанная в кабинете начальника смены. Состояние хорошее, повреждений почти нет.",
+   "Лабораторный образец, оставленный в подземном складе. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в тайнике охраны. Состояние хорошее, повреждений почти нет.",
+   "Редкая вещь, хранившаяся в подземном складе. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в лабораторном шкафу. Содержит данные об экспериментах.",
+   "Редкая вещь, хранившаяся в закрытом хранилище. Применение до конца не изучено.",
+   "Находка, сделанная в подземном складе. Содержит данные об экспериментах.",
+   "Предмет, найденный в кабинете начальника смены. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в кабинете начальника смены. Часто ищут коллекционеры и исследователи.",
+   "Лабораторный образец, оставленный в разрушенном цехе. Реагирует на электрический ток.",
+   "Предмет, найденный в тайнике охраны. Содержит данные об экспериментах.",
+   "Редкая вещь, хранившаяся в кабинете начальника смены. Реагирует на электрический ток.",
+   "Редкая вещь, хранившаяся в лабораторном шкафу. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в разрушенном цехе. Применение до конца не изучено.",
+   "Лабораторный образец, оставленный в кабинете начальника смены. Применение до конца не изучено.",
+   "Лабораторный образец, оставленный в тайнике охраны. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в тайнике охраны. Часто ищут коллекционеры и исследователи.",
+   "Редкая вещь, хранившаяся в подземном складе. Содержит данные об экспериментах.",
+   "Редкая вещь, хранившаяся в тайнике охраны. Реагирует на электрический ток.",
+   "Находка, сделанная в тайнике охраны. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в кабинете начальника смены. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в подземном складе. Применение до конца не изучено.",
+   "Находка, сделанная в тайнике охраны. Реагирует на электрический ток.",
+   "Лабораторный образец, оставленный в лабораторном шкафу. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в закрытом хранилище. Реагирует на электрический ток.",
+   "Лабораторный образец, оставленный в разрушенном цехе. Применение до конца не изучено.",
+   "Предмет, найденный в подземном складе. Может пригодиться для улучшения снаряжения.",
+   "Редкая вещь, хранившаяся в лабораторном шкафу. Применение до конца не изучено.",
+   "Предмет, найденный в закрытом хранилище. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в кабинете начальника смены. Состояние хорошее, повреждений почти нет.",
+   "Предмет, найденный в закрытом хранилище. Применение до конца не изучено.",
+   "Лабораторный образец, оставленный в лабораторном шкафу. Реагирует на электрический ток.",
+   "Предмет, найденный в тайнике охраны. Состояние хорошее, повреждений почти нет.",
+   "Предмет, найденный в разрушенном цехе. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в подземном складе. Состояние хорошее, повреждений почти нет.",
+   "Редкая вещь, хранившаяся в подземном складе. Применение до конца не изучено.",
+   "Лабораторный образец, оставленный в закрытом хранилище. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в подземном складе. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в подземном складе. Реагирует на электрический ток.",
+   "Предмет, найденный в закрытом хранилище. Может пригодиться для улучшения снаряжения.",
+   "Лабораторный образец, оставленный в лабораторном шкафу. Содержит данные об экспериментах.",
+   "Предмет, найденный в разрушенном цехе. Может пригодиться для улучшения снаряжения.",
+   "Лабораторный образец, оставленный в закрытом хранилище. Применение до конца не изучено.",
+   "Предмет, найденный в кабинете начальника смены. Реагирует на электрический ток.",
+   "Лабораторный образец, оставленный в лабораторном шкафу. Часто ищут коллекционеры и исследователи.",
+   "Находка, сделанная в закрытом хранилище. Применение до конца не изучено.",
+   "Находка, сделанная в подземном складе. Часто ищут коллекционеры и исследователи.",
+   "Лабораторный образец, оставленный в разрушенном цехе. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в кабинете начальника смены. Содержит данные об экспериментах.",
+   "Лабораторный образец, оставленный в подземном складе. Состояние хорошее, повреждений почти нет.",
+   "Предмет, найденный в кабинете начальника смены. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в закрытом хранилище. Может пригодиться для улучшения снаряжения.",
+   "Лабораторный образец, оставленный в закрытом хранилище. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в тайнике охраны. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в подземном складе. Содержит данные об экспериментах.",
+   "Редкая вещь, хранившаяся в лабораторном шкафу. Может пригодиться для улучшения снаряжения.",
+   "Находка, сделанная в кабинете начальника смены. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в лабораторном шкафу. Может пригодиться для улучшения снаряжения.",
+   "Предмет, найденный в закрытом хранилище. Состояние хорошее, повреждений почти нет.",
+   "Находка, сделанная в закрытом хранилище. Часто ищут коллекционеры и исследователи.",
+   "Находка, сделанная в лабораторном шкафу. Применение до конца не изучено.",
+   "Находка, сделанная в лабораторном шкафу. Часто ищут коллекционеры и исследователи.",
+   "Предмет, найденный в кабинете начальника смены. Применение до конца не изучено.",
+   "Находка, сделанная в тайнике охраны. Может пригодиться для улучшения снаряжения."
+  ],
+  "локация": [
+   "Лаборатория кибернетики с рядами терминалов и схем",
+   "Склад запчастей под открытым небом с ржавыми корпусами",
+   "Пустая комната с разбитым окном и паутиной",
+   "Механический цех с грохочущими станками и инструментами",
+   "Зона затопления с остатками машин на поверхности воды",
+   "Архивный зал с пыльными стеллажами и лампочками",
+   "Комната управления с пультами и контрольными панелями",
+   "Туннель с разрушенными стенами и лужами масла",
+   "Полуразрушенная столовая с обуглившейся мебелью",
+   "Площадь с фонтаном и разбитой скульптурой",
+   "Бункер с тусклым светом и картонными перегородками",
+   "Карантинный коридор с автоматическими дверями и камерами наблюдения",
+   "Операционная с медицинскими приборами и хирургическим столом",
+   "Развалинная улица с рухнувшими зданиями и обломками",
+   "Инженерный отсек с трубами и проводами",
+   "Подземелье с ржавыми клетками и останками животных",
+   "Ретрансляторная вышка с облупившейся краской и антеннами",
+   "Цех по переработке отходов с машинами и контейнерами",
+   "Погружённый в воду заводской корпус с окнами-бойницами",
+   "Смотровая площадка с разбитыми перилами и видом на пустошь",
+   "Помещение с тренажерами и манекенами для тренировки бойцов",
+   "Ветеринарный кабинет с оборудованием и стойлами",
+   "Шахта с металлическими лесенками и платформами",
+   "Отсек технического обслуживания с ящиками и инструментами",
+   "Гараж с брошенными автомобилями и мотоциклами",
+   "Территория склада с высокими штабелями коробок и контейнеров",
+   "Холодильник с испорченными продуктами и сломанными морозильниками",
+   "Запасной выход с лестницей и разбитыми оконными стеклами",
+   "Музей с экспонатами и диорамами о достижениях науки",
+   "Фабрика игрушек с грудастью поломанных кукол и машинок",
+   "Лаборатория биотехнологий — стерильная комната с автоклавами и пробирками.",
+   "Кафе «Под куполом» — уютное место с ретро-интерьером и автоматическим бариста.",
+   "Склад боеприпасов — тёмная комната с ржавыми ящиками и оружием на полках.",
+   "Гараж испытательных машин — просторное помещение с разбитыми машинами и инструментами.",
+   "Заводская столовая — грязноватая кухня с полуразрушенными столами и посудой.",
+   "Инженерный корпус — высокие потолки, запутанные трубы и панели управления.",
+   "Пункт технического обслуживания — пыльные стойки с запчастями и диагностические экраны.",
+   "Мусорный склад — хаотично сваленные отходы и разлагающиеся тела.",
+   "Технологический цех №4 — ряды станков и конвейеров, покрытые толстым слоем пыли.",
+   "Офис отдела кадров — пустая комната с потертыми стенами и старыми фотографиями.",
+   "Развлекательный центр «Спутник» — тускло освещённый зал с игровыми автоматами.",
+   "Центр контроля безопасности — массивный пульт управления и камеры наблюдения.",
+   "Комната отдыха персонала — покосившиеся кровати и потрёпанный ковёр.",
+   "Научно-исследовательский центр — светлые лаборатории с микроскопами и стеллажами.",
+   "Бункер для испытаний — бетонные стены, защитные двери и датчики движения.",
+   "Помещение энергоснабжения — шумные генераторы и контрольные приборы.",
+   "Служебный коридор — узкий проход со старой краской и табличками.",
+   "Регенератор воздуха — система трубопроводов и вентиляторов, наполненная гулом.",
+   "Временный пункт первой помощи — медицинские инструменты и аптечки в беспорядке.",
+   "Центральный архив предприятия — полки с пожелтевшими документами и картами.",
+   "Испытательная площадка оружия — открытые пространства с мишенями и защитными ограждениями.",
+   "Мастерская механика — верстаки, гаечные ключи и старые механизмы.",
+   "Хранилище образцов — металлические шкафы с пробирками и контейнерами.",
+   "Корпус жизнеобеспечения — системы очистки воды и вентиляции, изношенные элементы.",
+   "Чистилище — разрушенная зона с выжженными растениями и почвой."
+  ],
+  "организация": [
+   "Научно-исследовательский институт кибернетики",
+   "Инженерный центр перспективных разработок",
+   "Консорциум по созданию автономных систем",
+   "Бюро технической поддержки предприятий",
+   "Лаборатория экспериментальной робототехники",
+   "Группа координации научных исследований",
+   "Центр контроля и мониторинга безопасности",
+   "Научная коллегия по биотехнологиям",
+   "Отдел разработки инновационных технологий",
+   "Департамент автоматизации производственных процессов",
+   "Научно-исследовательский институт 'Прометей'",
+   "Инженерный центр 'Кибернетика-500'",
+   "Отдел перспективных разработок 'Ариадна'",
+   "Производственный комбинат 'Автоматрон'",
+   "Секция экспериментальной робототехники 'Механоид'",
+   "Департамент кибернетических исследований 'Логос'",
+   "Лаборатория бионики 'Органик'",
+   "Проектный отдел 'Механика будущего'",
+   "Служба безопасности комплекса 'Щит'",
+   "Группа сотрудников, которая отвечает за связь между цехами. Численность невелика.",
+   "Группа сотрудников, которая отвечает за связь между цехами. Имеет собственный склад и пост охраны.",
+   "Группа сотрудников, которая отвечает за снабжение комплекса. Численность невелика.",
+   "Подразделение предприятия, отвечающее за снабжение комплекса. Подчиняется напрямую руководству.",
+   "Подразделение предприятия, отвечающее за снабжение комплекса. Работает по строгому графику.",
+   "Рабочая группа, ответственная за безопасность объектов. Подчиняется напрямую руководству.",
+   "Рабочая группа, ответственная за ремонт оборудования. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за безопасность объектов. Работает по строгому графику.",
+   "Подразделение предприятия, отвечающее за безопасность объектов. Численность невелика.",
+   "Рабочая группа, ответственная за охрану лабораторий. Работает по строгому графику.",
+   "Подразделение предприятия, отвечающее за испытания новых моделей. Работает по строгому графику.",
+   "Подразделение предприятия, отвечающее за ремонт оборудования. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за связь между цехами. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за испытания новых моделей. Подчиняется напрямую руководству.",
+   "Подразделение предприятия, отвечающее за связь между цехами. Численность невелика.",
+   "Подразделение предприятия, отвечающее за охрану лабораторий. Работает по строгому графику.",
+   "Рабочая группа, ответственная за безопасность объектов. Работает по строгому графику.",
+   "Рабочая группа, ответственная за ремонт оборудования. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за ремонт оборудования. Подчиняется напрямую руководству.",
+   "Группа сотрудников, которая отвечает за связь между цехами. Подчиняется напрямую руководству.",
+   "Группа сотрудников, которая отвечает за связь между цехами. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за безопасность объектов. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за связь между цехами. Работает по строгому графику.",
+   "Рабочая группа, ответственная за снабжение комплекса. Численность невелика.",
+   "Группа сотрудников, которая отвечает за снабжение комплекса. Многие сотрудники пропали после аварии.",
+   "Подразделение предприятия, отвечающее за испытания новых моделей. Численность невелика.",
+   "Рабочая группа, ответственная за связь между цехами. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за охрану лабораторий. Работает по строгому графику.",
+   "Подразделение предприятия, отвечающее за испытания новых моделей. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за безопасность объектов. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за безопасность объектов. Многие сотрудники пропали после аварии.",
+   "Рабочая группа, ответственная за связь между цехами. Численность невелика.",
+   "Группа сотрудников, которая отвечает за испытания новых моделей. Многие сотрудники пропали после аварии.",
+   "Рабочая группа, ответственная за охрану лабораторий. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за охрану лабораторий. Численность невелика.",
+   "Подразделение предприятия, отвечающее за испытания новых моделей. Подчиняется напрямую руководству.",
+   "Группа сотрудников, которая отвечает за ремонт оборудования. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за охрану лабораторий. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за охрану лабораторий. Подчиняется напрямую руководству.",
+   "Группа сотрудников, которая отвечает за ремонт оборудования. Численность невелика.",
+   "Рабочая группа, ответственная за снабжение комплекса. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за охрану лабораторий. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за снабжение комплекса. Подчиняется напрямую руководству.",
+   "Рабочая группа, ответственная за испытания новых моделей. Работает по строгому графику.",
+   "Рабочая группа, ответственная за испытания новых моделей. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за ремонт оборудования. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за ремонт оборудования. Численность невелика.",
+   "Рабочая группа, ответственная за испытания новых моделей. Численность невелика.",
+   "Рабочая группа, ответственная за безопасность объектов. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за охрану лабораторий. Численность невелика.",
+   "Подразделение предприятия, отвечающее за охрану лабораторий. Многие сотрудники пропали после аварии.",
+   "Рабочая группа, ответственная за испытания новых моделей. Подчиняется напрямую руководству.",
+   "Подразделение предприятия, отвечающее за безопасность объектов. Подчиняется напрямую руководству.",
+   "Подразделение предприятия, отвечающее за снабжение комплекса. Многие сотрудники пропали после аварии.",
+   "Подразделение предприятия, отвечающее за снабжение комплекса. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за ремонт оборудования. Многие сотрудники пропали после аварии.",
+   "Подразделение предприятия, отвечающее за безопасность объектов. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за связь между цехами. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за испытания новых моделей. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за безопасность объектов. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за ремонт оборудования. Подчиняется напрямую руководству.",
+   "Подразделение предприятия, отвечающее за связь между цехами. Подчиняется напрямую руководству.",
+   "Группа сотрудников, которая отвечает за охрану лабораторий. Численность невелика.",
+   "Группа сотрудников, которая отвечает за ремонт оборудования. Многие сотрудники пропали после аварии.",
+   "Рабочая группа, ответственная за снабжение комплекса. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за безопасность объектов. Численность невелика.",
+   "Подразделение предприятия, отвечающее за ремонт оборудования. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за снабжение комплекса. Работает по строгому графику.",
+   "Рабочая группа, ответственная за связь между цехами. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за испытания новых моделей. Численность невелика.",
+   "Группа сотрудников, которая отвечает за испытания новых моделей. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за снабжение комплекса. Подчиняется напрямую руководству.",
+   "Группа сотрудников, которая отвечает за снабжение комплекса. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за безопасность объектов. Многие сотрудники пропали после аварии.",
+   "Рабочая группа, ответственная за связь между цехами. Подчиняется напрямую руководству.",
+   "Подразделение предприятия, отвечающее за ремонт оборудования. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за связь между цехами. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за охрану лабораторий. Подчиняется напрямую руководству.",
+   "Подразделение предприятия, отвечающее за снабжение комплекса. Численность невелика.",
+   "Группа сотрудников, которая отвечает за безопасность объектов. Подчиняется напрямую руководству.",
+   "Рабочая группа, ответственная за охрану лабораторий. Многие сотрудники пропали после аварии.",
+   "Подразделение предприятия, отвечающее за испытания новых моделей. Многие сотрудники пропали после аварии.",
+   "Группа сотрудников, которая отвечает за безопасность объектов. Численность невелика.",
+   "Подразделение предприятия, отвечающее за связь между цехами. Многие сотрудники пропали после аварии.",
+   "Рабочая группа, ответственная за охрану лабораторий. Подчиняется напрямую руководству.",
+   "Рабочая группа, ответственная за снабжение комплекса. Работает по строгому графику.",
+   "Группа сотрудников, которая отвечает за испытания новых моделей. Имеет собственный склад и пост охраны.",
+   "Подразделение предприятия, отвечающее за охрану лабораторий. Имеет собственный склад и пост охраны.",
+   "Рабочая группа, ответственная за ремонт оборудования. Численность невелика.",
+   "Рабочая группа, ответственная за ремонт оборудования. Подчиняется напрямую руководству."
+  ]
+ },
+ "categories": {
+  "персонаж": [
+   "Солдат",
+   "Учёный",
+   "Работник",
+   "Воин",
+   "Исследователь",
+   "Механик",
+   "Боец",
+   "Техник",
+   "Инженер",
+   "Патрульный",
+   "Раб",
+   "Проводник",
+   "Мутант",
+   "Робот",
+   "Лидер"
+  ],
+  "робот": [
+   "Воин",
+   "Исследователь",
+   "Пилот",
+   "Боевой",
+   "Грузовой",
+   "Разведчик",
+   "Страж",
+   "Снабженец",
+   "Механик",
+   "Охранник",
+   "Лётный",
+   "Техник",
+   "Работяга",
+   "Спасатель",
+   "Патрульный"
+  ],
+  "существо": [
+   "Солдат",
+   "Учёный",
+   "Мутант",
+   "Воин",
+   "Работник",
+   "Исследователь",
+   "Боец",
+   "Проводник",
+   "Механик",
+   "Охранник",
+   "Инженер",
+   "Разведчик",
+   "Страж",
+   "Техник",
+   "Защитник"
+  ],
+  "оружие": [
+   "Пистолеты",
+   "Автоматы",
+   "Снайперки",
+   "Штурмовые винтовки",
+   "Револьверы",
+   "Пулемёты",
+   "Гранатомёты",
+   "Лазерное оружие",
+   "Электрошокеры",
+   "Бластеры",
+   "Энергетические пушки",
+   "Импульсные ружья",
+   "Ракетницы",
+   "Миномёты",
+   "Противотанковые комплексы"
+  ],
+  "артефакт": [
+   "Энергоядро",
+   "Аномалия",
+   "Оружейная",
+   "Медицинская",
+   "Киберсистема",
+   "Транспорт",
+   "Энергостанция",
+   "Компьютер",
+   "Механизм",
+   "Псевдожизнь",
+   "СекретныйПроект",
+   "ЛокационнаяСистема",
+   "Документация",
+   "Генератор",
+   "БоеваяУстановка"
+  ],
+  "локация": [
+   "Город",
+   "Завод",
+   "Лаборатория",
+   "Бункер",
+   "Поляна",
+   "Склад",
+   "Крепость",
+   "Подземелье",
+   "Рубеж",
+   "Полигон",
+   "Поселение",
+   "Платформа",
+   "Маяк",
+   "Станция",
+   "Лес"
+  ],
+  "организация": [
+   "НаучныйИнститут",
+   "ПроизводственноеПредприятие",
+   "ВоенноеПодразделение",
+   "ИсследовательскаяЛаборатория",
+   "ГосударственнаяСлужба",
+   "ПартийнаяОрганизация",
+   "АкадемияНауки",
+   "ИнженерноеБюро",
+   "АгентурнаяСеть",
+   "ПатрульБезопасности",
+   "ГруппировкаМутантов",
+   "КибертехКомпани",
+   "ЦентральныйКомитет",
+   "ПромышленныйКомплекс",
+   "МедицинскийЦентр"
+  ]
+ },
+ "abilities": [
+  "Ядерный импульс",
+  "Атомное зрение",
+  "Радиоактивный туман",
+  "Гравитационный захват",
+  "Лазерный луч",
+  "Термобарический взрыв",
+  "Магнитная волна",
+  "Биомеханическое тело",
+  "Плазменный выброс",
+  "Сверхпрочность брони",
+  "Нейтронное излучение",
+  "Токсичный газ",
+  "Электрическая разрядка",
+  "Инфразвуковой удар",
+  "Кибернетический интеллект",
+  "Ускоренная регенерация",
+  "Боевой радар",
+  "Заразительный вирус",
+  "Импульсный выстрел",
+  "Киберреакция",
+  "Гравитационное притяжение",
+  "Атомное расщепление",
+  "Мгновенное перемещение",
+  "Рентгеновское зрение",
+  "Химическая маскировка",
+  "Взрывная волна",
+  "Ультразвуковой удар",
+  "Токсичная слизь",
+  "Термоядерный заряд",
+  "Ионное поле",
+  "Магнитные щупальца",
+  "Вирусная инфекция",
+  "Тепловое восприятие",
+  "Электрический разряд",
+  "Инфракрасный камуфляж",
+  "Нейтронный выстрел",
+  "Замедленное время",
+  "Шоковый паралич",
+  "Циклонная атака",
+  "Окислительный газ",
+  "Эхолокация",
+  "Обратная тяга",
+  "Газовая завеса",
+  "Механическая регенерация",
+  "Энергетический щит",
+  "Инфразвуковое воздействие",
+  "Молекулярная бомбардировка",
+  "Мощный захват",
+  "Электрошок",
+  "Самонаведение",
+  "Регенерация",
+  "Магнитное притяжение",
+  "Тепловое зрение",
+  "Ультразвук",
+  "Маскировка",
+  "Дальняя связь",
+  "Сканирование",
+  "Саморемонт",
+  "Реактивный рывок",
+  "Броневые пластины",
+  "Гидравлический захват",
+  "Звуковой импульс",
+  "Кислотный плевок",
+  "Ночное зрение",
+  "Рывок",
+  "Прыжок",
+  "Взлом систем",
+  "Подавление связи",
+  "Огненное дыхание",
+  "Замораживание",
+  "Дымовая завеса",
+  "Паутина",
+  "Корневой захват",
+  "Споровое облако",
+  "Ядовитые шипы",
+  "Каменная кожа",
+  "Подкоп",
+  "Магнитный щит",
+  "Плазменный разряд",
+  "Вибрация",
+  "Гипноз",
+  "Телекинез",
+  "Рикошет",
+  "Бронебойный удар",
+  "Электромагнитный импульс",
+  "Шумовая граната",
+  "Сетевой удар",
+  "Групповая атака",
+  "Охрана периметра",
+  "Патрулирование",
+  "Ремонт союзников",
+  "Сбор ресурсов",
+  "Копание тоннелей",
+  "Перенос грузов",
+  "Подъём на стены",
+  "Плавание под водой",
+  "Полёт на малой высоте",
+  "Блокировка дверей",
+  "Вызов подкрепления",
+  "Саморазрушение",
+  "Радиолокация",
+  "Термозащита",
+  "Антикоррозийное покрытие",
+  "Усиленный удар",
+  "Пилой по металлу",
+  "Резка заграждений"
+ ],
+ "factions": [
+  {
+   "name": "Отдел перспективных исследований",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Служба технического контроля",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение экспериментальной биологии",
+   "parent": "Природа"
+  },
+  {
+   "name": "Отделение экологической безопасности",
+   "parent": "Природа"
+  },
+  {
+   "name": "Подразделение по исследованию аномальных зон",
+   "parent": "Комплекс «Вавилов»"
+  },
+  {
+   "name": "Отделение ликвидации последствий аварий",
+   "parent": "Комплекс «Вавилов»"
+  },
+  {
+   "name": "Отделение робототехники и автоматизации",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение разработки новых материалов",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение изучения редких видов флоры и фауны",
+   "parent": "Природа"
+  },
+  {
+   "name": "Отделение экологического мониторинга",
+   "parent": "Природа"
+  },
+  {
+   "name": "Отделение создания био-роботов",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение генетических экспериментов",
+   "parent": "Природа"
+  },
+  {
+   "name": "Отделение реабилитации пострадавших территорий",
+   "parent": "Комплекс «Вавилов»"
+  },
+  {
+   "name": "Отделение исследования искусственного интеллекта",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение изучения мутагенеза",
+   "parent": "Природа"
+  },
+  {
+   "name": "Отделение восстановления утраченных технологий",
+   "parent": "Комплекс «Вавилов»"
+  },
+  {
+   "name": "Отделение разработки кибернетических систем",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение анализа данных и прогнозирования угроз",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение изучения древних артефактов",
+   "parent": "Комплекс «Вавилов»"
+  },
+  {
+   "name": "Отделение психологической адаптации сотрудников",
+   "parent": "Комплекс «Вавилов»"
+  },
+  {
+   "name": "Отделение проектирования робоорганизмов",
+   "parent": "Предприятие 3826"
+  },
+  {
+   "name": "Отделение мониторинга радиационного фона",
+   "parent": "Комплекс «Вавилов»"
+  }
+ ],
+ "meta": {
+  "source": "gigachat",
+  "model": "GigaChat",
+  "topped_up": [
+   "names[персонаж] +200 из офлайн-пула",
+   "descriptions[персонаж] +120 из офлайн-пула",
+   "names[робот] +50 из офлайн-пула",
+   "descriptions[робот] +150 из офлайн-пула",
+   "names[существо] +16 из офлайн-пула",
+   "descriptions[существо] +120 из офлайн-пула",
+   "descriptions[оружие] +120 из офлайн-пула",
+   "descriptions[артефакт] +120 из офлайн-пула",
+   "names[локация] +16 из офлайн-пула",
+   "descriptions[организация] +90 из офлайн-пула",
+   "abilities +58 из офлайн-пула"
+  ],
+  "usage": {
+   "requests": 42,
+   "prompt_tokens": 2623,
+   "completion_tokens": 13273,
+   "total_tokens": 15896
+  },
+  "created": "2026-12-19 15:21:53"
+ }
+}

@@ -1,0 +1,14 @@
+# ключи и локальные настройки (ключ GigaChat в репозиторий не коммитим)
+.env
+*.key
+
+# базы данных строятся скриптом load_db.py
+db/
+*.duckdb
+*.duckdb.wal
+
+__pycache__/
+*.pyc
+.idea/
+.venv/
+venv/

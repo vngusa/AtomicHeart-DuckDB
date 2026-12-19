@@ -1,0 +1,119 @@
+Запрос q08 (geo): Топ-10 населённых пунктов по числу записей
+Параметры: {"lat0": 61.67, "lon0": 50.83, "top_n": 10}
+
+----- SQL -----
+SELECT s.place, s.n, RANK() OVER (ORDER BY s.n DESC) AS rnk
+FROM (
+    SELECT p.name AS place, count(*) AS n
+    FROM record AS r
+    JOIN place AS p ON p.id = r.place_id
+    GROUP BY p.id, p.name
+) AS s
+ORDER BY s.n DESC, s.place
+LIMIT CAST(10 AS BIGINT)
+
+----- EXPLAIN -----
+╭─ Top N ──────────────────────────────────╮
+│ Top: 10                                  │
+│ Order By: n DESC, place ASC              │
+│ ~10 rows                                 │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: #0, #1, #2                  │
+│ ~617 rows                                │
+╰─────────────────────┬────────────────────╯
+╭─ Window ────────────┴────────────────────╮
+│ Projections:                             │
+│ rank() OVER (ORDER BY n DESC NULLS LAST) │
+│ ~617 rows                                │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: place, n                    │
+│ ~617 rows                                │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: CAST(#0 AS INTEGER), #1, #2 │
+│ ~617 rows                                │
+╰─────────────────────┬────────────────────╯
+╭─ Hash Group By ─────┴────────────────────╮
+│ Groups: #0, #1                           │
+│ Aggregates: count_star()                 │
+│ ~617 rows                                │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: id, name                    │
+│ ~50,000 rows                             │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: CAST(#0 AS TINYINT), #1     │
+│ ~50,000 rows                             │
+╰─────────────────────┬────────────────────╯
+╭─ Hash Join ─────────┴────────────────────╮
+│ Join Type: INNER                         │
+│ Conditions: place_id = id                │
+│ ~50,000 rows                             │
+╰─────────────────────┬────────────────────╯
+                      ├───────────────────────────────────────╮
+╭─ Seq Scan ──────────┴────────────────────╮  ╭─ Seq Scan ────┴───────────────╮
+│ Table: dataset_geo.main.record           │  │ Table: dataset_geo.main.place │
+│ Type: Sequential Scan                    │  │ Type: Sequential Scan         │
+│ Projections: place_id                    │  │ Projections: id, name         │
+│ ~50,000 rows                             │  │ ~26 rows                      │
+╰──────────────────────────────────────────╯  ╰───────────────────────────────╯
+
+
+----- EXPLAIN ANALYZE -----
+╭─ Summary ───────────╮
+│ Total Time: 0.0019s │
+╰─────────────────────╯
+╭─ Top N ──────────────────────────────────╮
+│ Top: 10                                  │
+│ Order By: n DESC, place ASC              │
+│ 10 rows                              0µs │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: #0, #1, #2                  │
+│ 26 rows                              0µs │
+╰─────────────────────┬────────────────────╯
+╭─ Window ────────────┴────────────────────╮
+│ Projections:                             │
+│ rank() OVER (ORDER BY n DESC NULLS LAST) │
+│ 26 rows                              0µs │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: place, n                    │
+│ 26 rows                              0µs │
+╰─────────────────────┬────────────────────╯
+╭─ Projection ────────┴────────────────────╮
+│ Projections: CAST(#0 AS INTEGER), #1, #2 │
+│ 26 rows                              0µs │
+╰─────────────────────┬────────────────────╯
+╭─ Hash Group By ─────┴────────────────────╮
+│ Groups: #0, #1                           │
+│ Aggregates: count_star()                 │
+│ 26 rows                              0µs │
+╰─────────────────────┒┎───────────────────╯
+╭─ Projection ────────┚┖───────────────────╮
+│ Projections: id, name                    │
+│ 50,000 rows                          0µs │
+╰─────────────────────┒┎───────────────────╯
+╭─ Projection ────────┚┖───────────────────╮
+│ Projections: CAST(#0 AS TINYINT), #1     │
+│ 50,000 rows                          0µs │
+╰─────────────────────┒┎───────────────────╯
+╭─ Hash Join ─────────┚┖───────────────────╮
+│ Join Type: INNER                         │
+│ Conditions: place_id = id                │
+│ 50,000 rows                          0µs │
+╰─────────────────────┰┰───────────────────╯
+                      ┃┠──────────────────────────────────────╮
+╭─ Table Scan ────────┚┖───────────────────╮  ╭─ Table Scan ──┴───────────────╮
+│ Table: dataset_geo.main.record           │  │ Table: dataset_geo.main.place │
+│ Type: Sequential Scan                    │  │ Type: Sequential Scan         │
+│ Projections: place_id                    │  │ Projections: id, name         │
+│ Dynamic Filters:                         │  │ Row Groups Scanned: 1 / 1     │
+│ optional: place_id IN PRF(id)            │  │ 26 rows                   0µs │
+│ Row Groups Scanned: 1 / 1                │  ╰───────────────────────────────╯
+│ 50,000 rows                          0µs │
+╰──────────────────────────────────────────╯
+
