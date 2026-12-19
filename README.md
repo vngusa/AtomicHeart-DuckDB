@@ -19,7 +19,7 @@ generator/gigaChat_client.py           клиент GigaChat (ключ из пе
 generator/text_pools.py                запросы к GigaChat и запасные шаблоны
 generator/validate.py                  проверка CSV (ID, bounds, FK, >=100 записей на НП)
 data/records.csv, reference.csv        итоговые данные (+ place, image, municipality, record_ability)
-queries/geo, queries/nogeo             13 запросов в двух вариантах
+queries/geo, queries/nogeo             15 запросов в двух вариантах
 scripts/                               загрузка в БД, замеры, ER, отчёт
 results/measurements.csv, plans/       результаты замеров и планы EXPLAIN
 report.pdf                             отчёт
@@ -74,7 +74,7 @@ python scripts/build_report.py      # report.pdf (числа берутся из
 
 ## Запросы
 
-13 запросов (`q01`–`q13`; обязательные 10 пунктов задания + варианты радиуса 10/100 км и KNN 100).
+13 запросов (`q01`–`q15`; обязательные 10 пунктов задания + варианты радиуса 10/100 км и KNN 100).
 В начале каждого файла указаны бизнес-вопрос, ожидаемая размерность и параметры. Параметры одинаковы в geo и nogeo
 (`queries/manifest.json`), задаются через `SET VARIABLE`, запрос выполняется как `PREPARE` / `EXECUTE`.
 
