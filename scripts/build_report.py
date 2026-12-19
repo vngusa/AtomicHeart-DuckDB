@@ -1,6 +1,4 @@
 #!/usr/bin/env python3
-"""Собирает report.pdf. Все числа берутся из data/meta.json и results/*.csv|json,
-ничего не вписано вручную. Если замеров ещё нет, разделы с ними помечаются как незаполненные."""
 import csv
 import json
 import statistics
@@ -439,13 +437,16 @@ def main():
           "выигрыш индексов в абсолютных числах невелик. Результаты получены на одном компьютере, значения времени "
           "зависят от его конфигурации.")
 
-    # ---------------- 9 ----------------
+   # ---------------- 9 ----------------
     S.append(Paragraph("9. Репозиторий и запуск", h1))
-    P("Ссылка на репозиторий: <b>указать после публикации</b>. Каталог проекта и пошаговая инструкция запуска "
-      "приведены в README.md. Кратко: pip install -r generator/requirements.txt, затем python scripts/run_all.py. "
-      "Ключ GigaChat задаётся переменной окружения GIGACHAT_CREDENTIALS (файл .env.example показывает формат) и "
-      "в репозиторий не коммитится.")
-
+    P("Ссылка на репозиторий: "
+      "<link href='https://github.com/vngusa/AtomicHeart-DuckDB' color='blue'>"
+      "https://github.com/vngusa/AtomicHeart-DuckDB</link>. "
+      "Каталог проекта и пошаговая инструкция запуска приведены в README.md. "
+      "Кратко: pip install -r generator/requirements.txt, затем python scripts/run_all.py. "
+      "Ключ GigaChat задаётся переменной окружения GIGACHAT_CREDENTIALS "
+      "(файл .env.example показывает формат) и в репозиторий не коммитится.")
+      
     def footer(canvas, doc):
         if doc.page > 1:
             canvas.setFont("T", 10)
